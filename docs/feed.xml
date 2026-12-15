@@ -5,11 +5,88 @@
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/" rel="alternate" type="text/html" />
   <id>https://ezharjan.github.io/DailyImageRetrievalArxiv/</id>
-  <updated>2026-12-11T23:53:35Z</updated>
+  <updated>2026-12-15T02:36:27Z</updated>
   <author>
     <name>Image Retrieval arXiv Daily</name>
   </author>
   <generator uri="https://github.com/Ezharjan/DailyImageRetrievalArxiv" version="2.0.0">daily_arxiv.py</generator>
+  <entry>
+    <id>https://arxiv.org/abs/2612.19637</id>
+    <title>Identity Lives in the Task Outputs: Measuring Re-identification Risk in Multitask Face and Body Embeddings</title>
+    <link href="https://arxiv.org/abs/2612.19637" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.19637" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-12T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author>
+      <name>Ricardo Ornelas</name>
+    </author>
+    <author>
+      <name>Kianna Ng</name>
+    </author>
+    <author>
+      <name>Ross Greer</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">A single embedding that serves many face and body tasks suits settings such as driver monitoring, where one camera must read emotion, gaze, pose and action. Such an embedding is also biometric data. We measure how much identity a multitask face-and-body embedding carries, built on frozen CLIP and DINOv2 ViT-B backbones, using a learned attacker evaluated on unseen identities. Our main finding is that identity is carried by the task outputs themselves. Given only the 154 outputs of the emotion, age, gaze, pose and action heads, the attacker verifies CelebA identities with AUC 0.85-0.91, against 0.89-0.94 from the full 1024-D embedding, and random projections of the embedding to the same width leak slightly more. This is not specific to our models: the non-demographic outputs of two public multitask models, FaceXFormer for faces and Hulk for bodies, verify identities outside their training data at AUC 0.92. Hard decisions still leak: four class labels alone give AUC 0.69-0.76, and every hard-decision interface we tested falls outside our utility tolerance. This persistent leakage is consistent with what happens when we try to remove identity. Linear subspace removal (including iterative null-space projection), gradient-reversal adversaries and two nonlinear erasers either leave identity recoverable (CelebA AUC at least 0.86 wherever utility is kept) or break a task, and the nonlinear erasers met our gender and race targets in none of 18 runs. Cosine-similarity evaluation hides this: after linear identity removal on DINOv2, cosine AUC falls to 0.53-0.58 while the learned attacker still reaches 0.74-0.86. Privacy claims for shared human representations should be tested with learned attackers on disjoint identities.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.18571</id>
+    <title>Design Patent Prior-Art Retrieval Grounded in Examiner Citations</title>
+    <link href="https://arxiv.org/abs/2612.18571" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.18571" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author>
+      <name>Youjin Jung</name>
+    </author>
+    <author>
+      <name>Noah Lee</name>
+    </author>
+    <author>
+      <name>Hyun-seok Min</name>
+    </author>
+    <author>
+      <name>Sungchul Choi</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">In design patent practice, retrieving relevant prior art is critical yet labor-intensive, both for applicants assessing patentability before filing and for examiners searching for citable references. Existing retrieval paradigms are predominantly framed as re-identification (Re-ID), supervised by different views of the same patent and thus optimized for global visual similarity. Prior-art relevance, however, is a finer-grained relationship between distinct designs that share specific design features--one that global visual similarity alone cannot capture. To bridge this gap, we formally define the task of Design Patent Prior-Art Retrieval, which aims to rank prior patents by their likelihood of being cited as prior art in examiner assessments of patentability. To support this task, we introduce Rejected Design patent pairs in Office Action (ReD-OA), the first benchmark that pairs design patents using examiner citations in Office Actions issued by the United States Patent and Trademark Office (USPTO). Building on this benchmark, we evaluate a broad spectrum of retrieval approaches to characterize the difficulty of the task and establish strong reference points for future research. As the strongest approach, we design DALI (Design-Attribute Late Interaction), a training-free retriever that represents each design patent with token-level embeddings in both modalities: CLIP text-token embeddings of LLM-extracted design attributes and CLIP image-patch embeddings of its drawings. It scores candidates by fusing per-modality ColBERT-style MaxSim late interaction, enabling fine-grained, attribute-sensitive matching beyond global similarity. DALI ranks first in both the $§$102 and $§$103 rejection scenarios. Our analysis further shows that substantial headroom remains in examiner-citation prior-art retrieval, underscoring ReD-OA as a challenging and practically grounded benchmark.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.17895</id>
+    <title>Demographic-Preserving Face Obfuscation via Constrained Latent Editing</title>
+    <link href="https://arxiv.org/abs/2612.17895" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.17895" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/UTA-SPLAB/DemoPreserve" rel="related" title="Code" />
+    <published>2026-12-11T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author>
+      <name>Seyyed Mohammad Sadegh Moosavi Khorzooghi</name>
+    </author>
+    <author>
+      <name>Shirin Nilizadeh</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Face obfuscation aims to reduce biometric re-identification risk while retaining utility for downstream use. Existing methods typically treat demographic attributes as soft utility goals rather than explicit constraints, allowing attributes such as race or gender to drift. We present Demographic-Preserving Face Obfuscation, a constrained latent-editing framework. After inverting a face into the latent space of a pretrained generator, we project candidate identity-changing edits into the nullspace of learned linear attribute directions. Strictly projected updates preserve specified linear latent scores; demographic prediction agreement in generated images is evaluated empirically. An optional vertical push is not nullspace-constrained and is reported separately. We evaluate a balanced RFW-derived development set and an identity-overlap-screened external BFW set using ArcFace, Face++, and Amazon Rekognition, and compare with DeepPrivacy2, CIAGAN, and unconstrained StyleGAN layer inheritance. A representative configuration selected on the development set transfers closely in paired race, gender, and joint preservation. C3 reduces repeated-release linkability across different photographs of the same identity on both datasets, and high rejection persists against a held-out linear verifier adapted over frozen ArcFace embeddings; neither test establishes anonymity. Baselines exhibit different privacy-preservation trade-offs. Stronger C3 editing can narrow subgroup obfuscation-success-rate (OSR) gaps while widening race- and joint-preservation disparities. Relative to recognizer-only TPR/TNR baselines, subgroup OSR orderings show mostly weak or negative rank agreement for Face++ and mixed agreement for ArcFace. These findings motivate reporting verification resistance, demographic stability, coverage, fairness, and residual linkability together.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.17664</id>
+    <title>Configuring Project-then-Quantize Embedding Compression: An Exact Distortion-Rate Law and Recall Prediction</title>
+    <link href="https://arxiv.org/abs/2612.17664" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.17664" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-10T00:00:00Z</published>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <author>
+      <name>Mariano Tepper</name>
+    </author>
+    <author>
+      <name>Tommaso Teofili</name>
+    </author>
+    <author>
+      <name>Thomas Veasey</name>
+    </author>
+    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
+    <summary type="text">Embeddings for vector search are often compressed by projecting them onto a principal subspace, rotating, and quantizing each coordinate with a few bits. In deployments, the number of dimensions, the bits per dimension, the subspace, and the number of candidates to rerank are set by rules of thumb; in published evaluations, by sweeping configurations and measuring recall on each, which requires encoding the database once per configuration. We show that, averaged over a random rotation, the reconstruction error of every such encoder is exactly $2(1 - \barρ) + \barρ\,c$ for any data, where $\barρ$ is the average norm of the projected data and $c$ depends only on the codebook through its dimension and bitrate. For a principal subspace, the spectrum gives $\barρ$ up to a small remainder, so one eigendecomposition predicts the distortion of every configuration, with a median error of $0.3\%$ on sixteen embedding datasets and no fitted parameter, and orders the configurations by recall. For every bitrate and codebook, PCA minimizes the distortion among all subspaces up to a gap that is computable before quantizing ($0.3\%$ of the distortion in the median configuration). Finally, we step from distortion to retrieval: from the exact distribution of each candidate's score error, we derive a training-free recall estimator. Its estimates are within $0.6$ percentage points of the measured recall on average, in configurations with a recall of at least $80\%$. This accuracy makes it possible to find the smallest configuration, in code bits, that reaches a target recall from a small sample of queries and without quantizing the database.</summary>
+  </entry>
   <entry>
     <id>https://arxiv.org/abs/2612.17307</id>
     <title>Know Where Photos Don't: A Place-Knowledge Prior for Image Geolocation</title>
@@ -2748,136 +2825,5 @@
     </author>
     <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
     <summary type="text">Industry labs offer leading multimodal embedding models only via proprietary APIs (e.g., Google, Amazon, ByteDance) or open weights (e.g., Alibaba, Tencent, NVIDIA), without releasing their full post-training data, recipes, and code. We present OpenEmbed, a family of 0.8B-9B multimodal embedding models with frontier-competitive performance and fully open post-training. Built on Qwen3.5 backbones over 122 datasets (51M curated query-target pairs), our two-stage recipe pairs contrastive learning with decoupled distillation. Across 2B-9B, OpenEmbed matches or approaches leading industry models on MMEB-V2, scoring 81.1 on its 36 image tasks (including a state-of-the-art 97.6 on grounding) and 82.4 on 24 visual-document tasks at 9B. OpenEmbed-2B exceeds the strongest prior fully open 2B model (VLM2Vec-V2) by 14 points on images and 11 on visual documents. OpenEmbed-9B also surpasses public benchmark results for Google, Amazon, and Voyage APIs on DOCCI and ViDoRe V3. Controlled ablations show that broader task coverage, lightweight vision adaptation, explicit page negatives, and decoupled distillation drive these gains. We release our data, code, and weights to support fully reproducible multimodal embedding research.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.02201</id>
-    <title>Adapting Foundation Models for Lesion-Aware Retrieval in 3D Neuroimaging</title>
-    <link href="https://arxiv.org/abs/2612.02201" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.02201" rel="related" type="application/pdf" title="PDF" />
-    <link href="https://github.com/Deemea/3D_lesion_retrieval" rel="related" title="Code" />
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Simon Lécluse</name>
-    </author>
-    <author>
-      <name>Matthis Maillard</name>
-    </author>
-    <author>
-      <name>Théo Estienne</name>
-    </author>
-    <author>
-      <name>Pietro Gori</name>
-    </author>
-    <author>
-      <name>Isabelle Bloch</name>
-    </author>
-    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
-    <summary type="text">Content-based image retrieval (CBIR) holds immense potential as a tool for clinical decision support and as a core component of modern medical AI workflows. However, retrieving localized lesions remains a significant challenge: generalist foundation models struggle to isolate subtle pathological signals from surrounding healthy tissue, and existing evaluation standards lack the capacity to assess lesion-specific retrieval for localized abnormalities. To bridge this gap, we first introduce a challenging lesion-aware retrieval benchmark of 3D brain MRIs alongside a suite of multi-criteria and fine-grained metrics designed to precisely quantify spatial and clinical similarity. We then propose an adaptation framework that includes a targeted attention mechanism to focus the retrieval process on pathologies, a multi-modal fusion scheme to integrate complementary clinical information across distinct MRI sequences, and a novel patch-based retrieval method. We extensively validate our approach across state-of-the-art 2D and 3D foundation models, providing a comprehensive comparative study of modern CBIR models and methods. Our code is available at https://github.com/Deemea/3D_lesion_retrieval.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.02106</id>
-    <title>SCORE: Turning Quantization Perturbations into Multimodal Alignment Gains through Dynamic Routing</title>
-    <link href="https://arxiv.org/abs/2612.02106" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.02106" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Guoqiang Yang</name>
-    </author>
-    <author>
-      <name>Yuedong Tan</name>
-    </author>
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <summary type="text">Multimodal alignment connects vision and language through shared semantic representations, providing a foundation for multimodal retrieval and understanding. Quantization offers an effective approach to deploying multimodal models under different storage and computational constraints. However, existing quantization methods often overlook the accumulation of quantization errors across successive network blocks, which can distort semantic flow trajectories and disrupt cross-modal alignment. Moreover, the semantic flows at the outputs of different blocks vary substantially in their sensitivity to quantization precision, making it difficult for static quantization strategies to exploit this input dependence. To address these challenges, we propose SCORE, a semantic-flow-correction-driven dynamic mixed-precision routing framework that integrates adaptive precision allocation, flow-matching-based blockwise semantic correction, and alignment-risk optimization under precision constraints. Specifically, SCORE dynamically selects blockwise computation paths with different bitwidths for individual queries and introduces bitwidth-conditioned flow matching to correct quantized representations at each block, thereby mitigating the accumulation and propagation of quantization errors through subsequent blocks. Through dynamic routing, SCORE transforms quantization perturbations that would otherwise impair semantic representations into input-adaptive computational flexibility, creating richer semantic trajectories under shared weights and unlocking the representational potential of low-precision models to enhance cross-modal semantic expressiveness. Experiments across diverse vision-language models show that SCORE consistently preserves cross-modal semantic alignment under precision budgets ranging from 2 to 7 bits.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.02042</id>
-    <title>CruxSearch: Benchmarking Reasoning-Intensive Multimodal Agentic Search</title>
-    <link href="https://arxiv.org/abs/2612.02042" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.02042" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Minhao Sun</name>
-    </author>
-    <author>
-      <name>Eric Tao</name>
-    </author>
-    <author>
-      <name>Li Huang</name>
-    </author>
-    <author>
-      <name>Liyan Liu</name>
-    </author>
-    <author>
-      <name>Zhijing Wu</name>
-    </author>
-    <author>
-      <name>Xiaohan Yu</name>
-    </author>
-    <author>
-      <name>Lang Mei</name>
-    </author>
-    <author>
-      <name>Chao Feng</name>
-    </author>
-    <author>
-      <name>Jinchao Ma</name>
-    </author>
-    <author>
-      <name>Sichen Kang</name>
-    </author>
-    <author>
-      <name>Siyu Mo</name>
-    </author>
-    <author>
-      <name>Ziao Ma</name>
-    </author>
-    <author>
-      <name>Ying Wang</name>
-    </author>
-    <author>
-      <name>Chong Chen</name>
-    </author>
-    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
-    <summary type="text">Multimodal search agents gather evidence from the open web and reason over incomplete observations. While recent benchmarks heavily involve image retrieval and inspection, visual evidence often serves as a superficial component rather than a driver for compositional or cross-modal validation reasoning. As a result, agents can succeed without intensive reasoning, leaving intermediate inference untested. To bridge this gap, we introduce CruxSearch, a benchmark of 223 tasks featuring a Reasoning-in-the-Loop design that demands intensive reasoning throughout the search process. The benchmark spans four task families: Correction, Reduction, Clue Unification, and X-View Closure. These tasks respectively involve correcting factual image edits through web-based verification, narrowing candidate sets via visual constraints, connecting independent clues through shared entities or events, and aligning complementary views. Experiments across 19 proprietary and open-source models show that current agents remain far from solving reasoning-intensive multimodal search, with even the top-performing Claude-Opus-5.5 achieving only 62.78% accuracy. These results underscore persistent challenges in iterative visual seeking, candidate refinement, and cross-modal verification.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.01945</id>
-    <title>Same Patient, Same Disease: One Anatomy-Aware Embedding for 2D-3D Brain MRI Retrieval</title>
-    <link href="https://arxiv.org/abs/2612.01945" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.01945" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-01T00:00:00Z</published>
-    <updated>2026-12-03T00:00:00Z</updated>
-    <author>
-      <name>Anxin Guo</name>
-    </author>
-    <author>
-      <name>Bohan Zhan</name>
-    </author>
-    <author>
-      <name>Yu Fang</name>
-    </author>
-    <author>
-      <name>Minhui Yu</name>
-    </author>
-    <author>
-      <name>Yixin Wang</name>
-    </author>
-    <author>
-      <name>Joseph Dehoney</name>
-    </author>
-    <author>
-      <name>Mingjie Li</name>
-    </author>
-    <author>
-      <name>Kilian M. Pohl</name>
-    </author>
-    <author>
-      <name>Hesheng Wang</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Retrieving relevant prior cases is a long-standing need in neuroimaging and increasingly the step that grounds retrieval-augmented medical AI in real patient data. For brain MRI, it serves two needs: finding earlier scans of the same patient, and finding other patients with a similar disease. These two notions of similarity diverge: brains that look nearly identical can carry different diagnoses. Both become harder when the query is a few 2D slices and the database holds 3D volumes, since the slices cover only a fraction of the anatomy, and features from 2D and 3D encoders are not directly comparable. We propose UniAnat, which uses brain anatomy as the common reference to map sparse 2D slices and complete 3D volumes into one embedding that serves both needs. Multi-scale spatial encoding preserves the spatial layout of the brain, which facilitates the alignment of slice and volume representations and distinguishes individuals. Anatomical Region Interaction (ARI) locates the same regions in both inputs and models their relationships, which carry disease-related signal. On the same embedding, Anatomy-Guided Clinical Similarity (AGCS) refines disease-relevant ranking using morphometric relationships, leaving identity matching unchanged. Extensive experiments on four brain MRI datasets, including ADNI, OASIS-3, NCANDA, and ABCD, demonstrate that UniAnat achieves state-of-the-art performance in both subject re-identification and disease-relevant retrieval across 2D-to-3D and 3D-to-3D settings, while exhibiting strong cross-dataset generalization.</summary>
   </entry>
 </feed>
