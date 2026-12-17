@@ -5,11 +5,207 @@
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/" rel="alternate" type="text/html" />
   <id>https://ezharjan.github.io/DailyImageRetrievalArxiv/</id>
-  <updated>2026-12-16T17:32:42Z</updated>
+  <updated>2026-12-17T13:43:28Z</updated>
   <author>
     <name>Image Retrieval arXiv Daily</name>
   </author>
   <generator uri="https://github.com/Ezharjan/DailyImageRetrievalArxiv" version="2.0.0">daily_arxiv.py</generator>
+  <entry>
+    <id>https://arxiv.org/abs/2612.27171</id>
+    <title>InstantProtect: Zero-Shot Facial Privacy Protection via Identity-Anchored Dual Guidance</title>
+    <link href="https://arxiv.org/abs/2612.27171" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.27171" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Dong Han</name>
+    </author>
+    <author>
+      <name>Yong Li</name>
+    </author>
+    <author>
+      <name>Joachim Denzler</name>
+    </author>
+    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
+    <summary type="text">Facial Recognition (FR) technology is widely used in large-scale image retrieval systems, which allow users to upload facial photos and retrieve a vast amount of online contents related to that individual. This technology not only infers identity but may also expose users' digital footprints (such as social media activities, private photos, and news reports), thereby raising serious privacy concerns. In this context, the existing anti-facial recognition methods aim to protect user privacy by modifying facial images to prevent malicious retrieval and recognition. To further address this challenge, we introduce InstantProtect, a training-free method that is designed to protect facial privacy from FR systems. InstantProtect mainly consists of two components. Latent ID-Shifting Guidance (LISG) generates robust adversarial samples with target identity by manipulating the diffusion process of a latent diffusion model. Besides, Structural Masked Attention Guidance (S-MAG) introduces additional guidance ensuring the preservation of visual fidelity of initial identity to maintain overall appearance. By leveraging both guidance mechanisms, InstantProtect effectively shields an individual's identity against the unauthorized FRs while maintaining high image fidelity. Our experiments demonstrate that InstantProtect achieves competitive protection performance with transferability across various FRs, flexibility in impersonation of arbitrary identity and high-speed image generation compared with the state-of-the-arts. All images used in this work are from public datasets.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.26890</id>
+    <title>Conformal Prediction for Reliable Visual Place Recognition</title>
+    <link href="https://arxiv.org/abs/2612.26890" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.26890" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Amanuel S. Gebreyesus</name>
+    </author>
+    <author>
+      <name>Amr Alkhatib</name>
+    </author>
+    <author>
+      <name>Stephanie Lowry</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Robots and autonomous systems need reliable localization for long-term autonomous navigation. Without an understanding of the uncertainty in the localization predictions, a wrong result could lead to failure in the localization and navigation systems. In this paper, we propose a conformal-prediction-based approach to uncertainty quantification for Visual Place Recognition (VPR), image-based localization systems. Conformal prediction is an uncertainty quantification framework that constructs prediction sets of variable size, indicating the uncertainty of the underlying model, while providing a guarantee that a true match is contained within the set with a user-defined confidence level. We evaluate coverage accuracy and characteristics of the retrieved sets by applying the proposed approach to five VPR techniques and five benchmark datasets. Moreover, we show how incorporating uncertainty-aware predictions can offer advantages over another thresholding method and conventional nearest neighbor retrieval method that typically produces top-k predictions with over-confidence.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.26268</id>
+    <title>EviLoom: Query-Time Evidence Weaving from Multimodal Memory</title>
+    <link href="https://arxiv.org/abs/2612.26268" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.26268" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/Danielxu0208/EviLoom" rel="related" title="Code" />
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Dannong Xu</name>
+    </author>
+    <author>
+      <name>Xinjiang Wang</name>
+    </author>
+    <author>
+      <name>Jinglu Wang</name>
+    </author>
+    <author>
+      <name>Zongyu Guo</name>
+    </author>
+    <author>
+      <name>Yan Lu</name>
+    </author>
+    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
+    <summary type="text">Multimodal memory systems must answer questions that arise long after their records are collected, without knowing in advance which records and details those questions will need. Existing methods prepare associations and descriptions offline, before any question is known. Following prepared relations can bring irrelevant records into the answer context, and compressed descriptions can omit visual details that a later question requires. We present EviLoom, a framework that decides which records to combine and which details to examine only after the question is known. Offline, EviLoom builds searchable records and keeps the source media, without precomputing relations. At query time, multi-round retrieval identifies the items that the reasoning depends on, and the images among them anchor a local completion step that adds records captured nearby in time and place. A consolidation step keeps these key items while fitting the evidence within a fixed budget, and the answerer reads the source media of this bounded evidence set directly. On ATM-Bench for personal long-term memory and MultiHaystack for general-domain multimodal retrieval, EviLoom achieves state-of-the-art results under both open-source and proprietary backbones. It improves the overall score on ATM-Bench by up to 3.8 percentage points while reducing online cost by at least 5.6 times relative to the strongest baselines. Code is available at https://github.com/Danielxu0208/EviLoom.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.26261</id>
+    <title>GeoVerdict: Image Geolocalization as Dynamic Evidential Argumentation with Vision-Language Agents</title>
+    <link href="https://arxiv.org/abs/2612.26261" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.26261" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Hongling Pan</name>
+    </author>
+    <author>
+      <name>Ruoxuan Wang</name>
+    </author>
+    <author>
+      <name>Hao Tong</name>
+    </author>
+    <author>
+      <name>Yuhui Lin</name>
+    </author>
+    <author>
+      <name>Yuhang Zhao</name>
+    </author>
+    <author>
+      <name>Kaidong Wu</name>
+    </author>
+    <author>
+      <name>Xiang Jing</name>
+    </author>
+    <author>
+      <name>Ying Zhang</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Image geolocalization, inferring where a photograph was taken from its visual content alone, underpins news verification, open-source intelligence, and disaster response. The task is hardest on scenes with no landmark, where the answer must be assembled from small, scattered, and partly conflicting clues. Vision-language models (VLMs) process such scenes in a single inference pass: tiny clues go unnoticed, conflicts are never explicitly weighed, and an early wrong guess steers all later output. We propose GeoVerdict, a training-free framework that instead treats geolocalization as dynamic evidential argumentation: observations extracted from magnified image regions serve as arguments that support or refute candidate locations and are ranked against one another when they clash. A location becomes the verdict only by surviving adjudication against every recorded counter-argument. A Cognitive State Graph records the arguments and their relations, and deterministic graph diagnostics route each open issue that still blocks a verdict to the VLM agent equipped to resolve it. We further release GeoVerdict-Bench, a leakage-controlled benchmark of 400 landmark-free images with conflicting clues. On it, GeoVerdict lifts the 1-km accuracy of an open-source backbone from 0.5% to 5.8%, an 11.5times gain and 3.2times the accuracy of the strongest dedicated geolocalization baseline, and reaches 9.8% with a stronger proprietary backbone; it also reduces geodesic error on 78.5% of the images relative to direct prompting of the same backbone.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.26180</id>
+    <title>Decoupled Backbone Adaptation and Adapter Recovery for Modality-Incremental and Lifelong Person Re-Identification</title>
+    <link href="https://arxiv.org/abs/2612.26180" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.26180" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/dyongtai/BAAR" rel="related" title="Code" />
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Yongtai Deng</name>
+    </author>
+    <author>
+      <name>Jialong Zuo</name>
+    </author>
+    <author>
+      <name>Hanyu Zhou</name>
+    </author>
+    <author>
+      <name>Rui Jin</name>
+    </author>
+    <author>
+      <name>Huiying Xu</name>
+    </author>
+    <author>
+      <name>Xinzhong Zhu</name>
+    </author>
+    <author>
+      <name>Nong Sang</name>
+    </author>
+    <author>
+      <name>Changxin Gao</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Existing lifelong person re-identification (LReID) studies mostly assume a single visible modality or a fixed cross-modal setting, overlooking practical Modality-Incremental Person Re-Identification (MI-ReID) deployments where diverse query modalities arrive progressively. Under such large cross-modal shifts, coupling new-task adaptation with retention constraints on a shared backbone severely restricts model plasticity. We find that historical capabilities are not permanently lost after unconstrained backbone updates, but can be recovered post-hoc by realigning task-specific encoding pathways using shared visual inputs. Accordingly, we propose Backbone Adaptation and Adapter Recovery (BAAR) to decouple historical recovery from new-task adaptation. BAAR first freely adapts the shared backbone to the current task without retention constraints, preserving full plasticity. It then freezes the backbone and reuses the RGB images readily available at each stage as proxies to train lightweight paired adapters against the previous-stage model, restoring historical pathways while maintaining compatibility with fixed galleries. To systematically evaluate MI-ReID, we establish MI-Bench, a six-stage benchmark supporting both standard and re-indexing-free retrieval protocols. Extensive experiments on MI-Bench and established LReID benchmarks show that BAAR achieves strong adaptability and near-zero forgetting, surpassing the strongest MI-Bench competing method by 20.07% and 21.40% in mAP under the two protocols. The code and benchmark will be made publicly available at https://github.com/dyongtai/BAAR.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.25910</id>
+    <title>A Composable Graph Index for Hybrid Vector Search</title>
+    <link href="https://arxiv.org/abs/2612.25910" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.25910" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-16T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Tengyue Guo</name>
+    </author>
+    <author>
+      <name>Bin Wang</name>
+    </author>
+    <author>
+      <name>Ziwen Song</name>
+    </author>
+    <author>
+      <name>Xiaochun Yang</name>
+    </author>
+    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
+    <summary type="text">Hybrid search combines approximate nearest neighbor search with predicates over structured attributes, such as category or price conditions. For graph-based methods, a graph built over the full dataset typically reflects vector proximity and may lack useful edges among objects satisfying a predicate. When only a small fraction of objects satisfy it, restricting traversal to them may break search paths, while traversing other objects adds overhead. Building separate graphs for the potentially exponential number of subsets would require prohibitive space. The challenge is to provide effective navigation for different predicates while controlling search and storage costs. We present iPreGraph, a composable graph indexing framework for general Boolean predicates over multiple structured attributes. It organizes objects into attribute-based groups of different sizes and builds reusable base graphs for them. For each query, iPreGraph selects and combines edges from the base graphs to construct a predicate-dedicated graph over the objects satisfying the predicate. Search proceeds on this graph, with its edges composed on demand during traversal. This composition allows iPreGraph to reuse pre-built edges from attribute groups relevant to the current predicate, select more suitable neighbors, and reduce exploration of objects that fail the predicate without constructing a separate index for each predicate. Experiments on five real-world vector datasets cover numeric, categorical, and hybrid predicates. At Recall@10 &gt;= 0.90, iPreGraph outperforms all evaluated baselines on most workloads, delivering up to 41.7 times the throughput of the fastest baseline on the same workload.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.25573</id>
+    <title>When Does Surrounding Traffic Help Vehicle Re-Identification?</title>
+    <link href="https://arxiv.org/abs/2612.25573" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.25573" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-15T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Seungjin Kim</name>
+    </author>
+    <author>
+      <name>Roger Figueroa Quintero</name>
+    </author>
+    <author>
+      <name>Vinit Katariya</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Can the traffic around a vehicle help to identify it across cameras? Vehicle re-identification finds the same vehicle in different cameras, mostly by how it looks, and this often fails when many vehicles look alike. The vehicles that travel next to it, its neighbors, can help: two sightings that have the same neighbors, in similar positions, likely show the same vehicle. We introduce PEAT, which adds two cues to an existing appearance encoder: the transit time between two cameras, and the neighbors. PEAT finds which neighbors in the two cameras are the same vehicle, lets some remain unmatched, and scores how much each match supports or weakens the candidate, using how the neighbors look and how they move relative to the vehicle. Standard benchmarks keep each vehicle and not the vehicles around it, so we build evaluations from multi-camera traffic video that keep them. PEAT improves all twelve appearance encoders that we test, on all four evaluation sets. The gains are large where vehicles keep the same neighbors across cameras and small where they rarely do. Neighbors help most when a vehicle has look-alikes, and the gain grows with the number of neighbors seen in both cameras.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.25484</id>
+    <title>Automating a Content-Analysis Codebook for Bodily Exposure in Brand Imagery: Post-Grouped Splits, Codebook-Aligned Person Gating, and Held-Out-Brand Evaluation</title>
+    <link href="https://arxiv.org/abs/2612.25484" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.25484" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-10-22T00:00:00Z</published>
+    <updated>2026-12-17T00:00:00Z</updated>
+    <author>
+      <name>Ishita Sharma</name>
+    </author>
+    <author>
+      <name>Hojoon Choi</name>
+    </author>
+    <author>
+      <name>Nah Ray Han</name>
+    </author>
+    <author>
+      <name>Jennifer Vardeman</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Communication researchers measure sexual imagery in advertising by hand-coding images against a written codebook. Automating that coding takes more than an accurate classifier: splits should respect post structure, and accuracy should be measured on held-out brands against the best constant answer. We study a four-level bodily-exposure codebook (no human, demure, suggestive, partially clad), adapted from Soley and Reid's nudity scale, on 4,005 Instagram brand images. First, we split by post: an image-level split would put a same-post image across the boundary for 33.2% of images. Models trained on such a split score 1.7 points higher in domain on average over three training seeds, a small difference that is not statistically established. Second, a person gate applies our most-exposed-person rule by detecting people, classifying each, and keeping the highest level. Third, a held-out-brand protocol reports gain over the largest-class baseline, weighted kappa, and exact McNemar tests. With the gate, a ConvNeXt-Tiny classifier reaches 85.1% four-level accuracy in domain and 77.2% and 77.0% on two held-out brands (corpus duplicates removed), 15.2 to 52.1 points above the constant baseline. The gate does not improve accuracy overall. It costs 1.7 to 2.0 points in domain, a significant loss with each seed. A variant that keeps person crops whole does not remove the cost. The gate has no detectable effect on one held-out brand. Its 2.7-point gain on the other is smaller with other seeds and never significant. On that brand, a binary revealing-versus-not collapse scores below its constant baseline, so we recommend four-level reporting.</summary>
+  </entry>
   <entry>
     <id>https://arxiv.org/abs/2612.25006</id>
     <title>TokenGeo: Dense Differential Token Matching for Zero-Shot UAV-Satellite Geo-Localization</title>
@@ -2468,212 +2664,5 @@
     </author>
     <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
     <summary type="text">Generating clinically accurate reports from 3D computed tomography (CT) requires capturing patient-specific findings across multiple anatomical regions. Although retrieval-augmented generation (RAG) provides complementary clinical context, retrieved passages may contain mismatched findings, and query relevance does not guarantee usefulness for report generation. We propose RAGOR-CT (Retrieval-Augmented Generation with Organ-wise Reinforcement Learning for CT Radiology Report Generation), a four-stage framework that jointly learns where and how to retrieve and how to use the selected evidence. First, global and organ-specific CT features are extracted and projected into visual tokens. Second, a frozen base generator combines these tokens with a report-generation prompt to produce a draft report, from which organ-level queries are extracted. Third, organ-wise image and text retrieval identifies candidate evidence from a training-only memory using a trained clinical reranker. Text queries are matched against generated reports from training samples, while the corresponding ground truth reports are retrieved. A shared router selects image-based evidence, text-based evidence, or no external evidence for each organ. Fourth, a retrieval-conditioned generator integrates the selected evidence with the original visual tokens and prompt to produce a complete report. The clinical reranker is trained to maximize clinical agreement of the retrieved content with the current study. The router and retrieval-conditioned generator are trained jointly using reinforcement learning. Clinical rewards with group relative advantages are used for the router. The generator is optimized using supervised cross-entropy and clinical and language rewards with decoupled group-relative normalization. Experiments on CT-RATE, RAD-ChestCT and Merlin demonstrate its effectiveness in chest and abdominal CT report generation.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.08375</id>
-    <title>RaBitQ Vector Search on the Arm Cores of a CXL Memory Device: Costs, Energy, and a Hot Tier</title>
-    <link href="https://arxiv.org/abs/2612.08375" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.08375" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <author>
-      <name>Shiju Li</name>
-    </author>
-    <author>
-      <name>Younghoon Min</name>
-    </author>
-    <author>
-      <name>Hoshik Kim</name>
-    </author>
-    <author>
-      <name>Jongryool Kim</name>
-    </author>
-    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
-    <summary type="text">Some CXL memory devices carry processors. We measure two-stage RaBitQ vector search on one, Marvell's Structera A with 16 Arm cores. Its speed depends on four costs: the call, the memory path, the waiting host thread, and irregular refinement. With these handled, one board reaches the single-query IVF latency of a tuned 32-core host socket at about a third of the incremental energy. On billion-scale DEEP1B, the board keeps the most-probed clusters as a hot tier in front of CXL memory, which lowers median latency by 18% and energy by 17%. Against a host DRAM cache with the same clusters, it saves 13% energy at equal latency. The gain grows with the memory its cores reach.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.08131</id>
-    <title>Consistency-Aware Text-Driven Representation Learning for Multimodal Vehicle Re-Identification</title>
-    <link href="https://arxiv.org/abs/2612.08131" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.08131" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-11-30T00:00:00Z</published>
-    <updated>2026-12-08T00:00:00Z</updated>
-    <author>
-      <name>Tong Ding</name>
-    </author>
-    <author>
-      <name>Yuan Sun</name>
-    </author>
-    <author>
-      <name>Xu Wang</name>
-    </author>
-    <author>
-      <name>Yongxiang Li</name>
-    </author>
-    <author>
-      <name>Xingfeng Li</name>
-    </author>
-    <author>
-      <name>Chao Su</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Multimodal vehicle re-Identification (ReID) aims to retrieve the same vehicle by utilizing complementary information across heterogeneous modalities. Recent studies generate vehicle descriptions for images in each modality, using them as semantic references to guide models to focus on corresponding visual cues or using them to supply identity information. However, existing generation pipelines often emphasize descriptive completeness while overlooking the requirements for using text as a semantic reference and for identity supplementation. Moreover, prior methods provide limited control over how textual semantics guide visual feature formation during encoding, and lack selective supplementation for each modality based on complementary identity cues retained by other modalities. To address these issues, we propose CTRL, a Consistency-Aware Text-Driven Representation Learning framework. Its text generation pipeline unifies attribute values and models modality-specific visibility to generate descriptions supported by the corresponding images and consistent in attribute values across modalities. Intra-modal Text-guided Feature Refinement (ITFR) uses text to assess the identity relevance of image regions and thereby constrains the scope of information propagation during visual encoding, suppressing interference from weak-identity information. Cross-modal Text-guided Semantic Completion (CTSC) assesses textual identity semantics based on the degree of source-modality support and the strength of target-modality responses, selecting reliable complementary cues for cross-modal identity supplementation. Experiments on three multimodal vehicle ReID datasets show the method's superior effectiveness.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.07877</id>
-    <title>EIDORA: The Embedding Space Explorer for Collection Data</title>
-    <link href="https://arxiv.org/abs/2612.07877" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.07877" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <author>
-      <name>Tillmann Ohm</name>
-    </author>
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <summary type="text">EIDORA is a desktop application for the exploratory visual analysis of collection data and their vector representations. Interactive 2D projections, combined with navigation, filtering, and visual encodings, allow researchers to investigate patterns and relationships, examine changes across time or other ordered dimensions, and compare alternative representations of the same material. Embedding computation, clustering, and dimensionality reduction can be performed locally or imported as existing vector data and analytical results, allowing the workflow to be entered at different stages of a research project. A hosted Model Zoo provides a growing selection of text, image, video, audio, and multimodal embedding models for download and local execution, while flexible import options support a wide range of vector data formats. EIDORA records model information, computational methods, and parameters to support documentation and reproducibility, while integrated tools produce publication-ready figures and animations from saved analytical views.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.07850</id>
-    <title>Evaluating AlphaEarth Foundations for Tree Genus or Species Classification: Site Effects and Label Transfer</title>
-    <link href="https://arxiv.org/abs/2612.07850" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.07850" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <author>
-      <name>Patrick N. Hadinata</name>
-    </author>
-    <author>
-      <name>Zachary Crennen</name>
-    </author>
-    <author>
-      <name>Rodman R. Linn</name>
-    </author>
-    <author>
-      <name>Adam Atchley</name>
-    </author>
-    <author>
-      <name>Ertugrul Taciroglu</name>
-    </author>
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <summary type="text">Classifying tree genus or species is a decades-old problem essential for carbon accounting, biodiversity monitoring, and fire-risk assessment. Airborne hyperspectral and LiDAR campaigns can provide high-fidelity data locally, but scaling these methods to continental extents with frequent revisit remains challenging due to cost and logistical constraints. Satellite-only approaches, in contrast, have more frequent revisits. However, it has coarser resolution and requires rigorous data cleaning, bias correction, and spatial alignment. Recent advances in remote sensing foundation models, such as Google's AlphaEarth Foundations (AEF), have generated dense multimodal embeddings that can mitigate this gap by accounting for heterogeneous data from various sources, but their effectiveness in discriminating tree species or genus remains unexplored. We benchmark AEF embeddings on NEON field inventories from several ecologically diverse U.S. sites, probing (i) cross-site consistency of species-specific embeddings, (ii) the effect of different classifier heads, (iii) performance relative to conventional multi-sensor satellite inputs, (iv) the usefulness of AEF alone for site-specific genus classification, (v) the benefit of adding tree-structure information, (vi) the effect of higher-spatial-purity pure-pixel subsets, (vii) transferability from GBIF occurrence records, and (viii) the effect of restricting the prediction set using prior information on locally occurring taxa. The results show that AEF embeddings provide useful species or genus information when labels are sufficient locally. We show that AEF embeddings outperform traditional multisensor baselines and adding supplementary structural information or finer-resolution pixel selections only adds a modest improvement. However, transferring this information to large scale regions requires substantially better spatial and temporal sampling.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.07762</id>
-    <title>Vision-Language Identity Reranking for Text-to-Image Person Retrieval</title>
-    <link href="https://arxiv.org/abs/2612.07762" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.07762" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <author>
-      <name>Jiayi Ni</name>
-    </author>
-    <author>
-      <name>Zac Wang</name>
-    </author>
-    <author>
-      <name>Cheng-Yen Yang</name>
-    </author>
-    <author>
-      <name>Sujit Biswas</name>
-    </author>
-    <author>
-      <name>Zheng Liu</name>
-    </author>
-    <author>
-      <name>Roopa Prabhu</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Text-to-image person retrieval (TIPR) searches a gallery for every image of a person described in natural language. A description is written from a single image, so other views of the person may hide some described attributes. Most rerankers, including recent ones built on vision-language models (VLMs), score each candidate independently and can rank such views below look-alikes. Even for a fine-tuned VLM reranker, an oracle that gives every view of the described person its best-matching view's score raises mAP by 10.7-16.1 points. To address this problem, we propose Vision-Language Identity Reranking (VLIR), which jointly learns cross-modal matching and intra-modal identity association within a single VLM. From the same visual tokens, the VLM produces a query-dependent match score and, through a linear head, a query-independent identity embedding. Identity-conditioned pooling then uses these embeddings to propagate the score of the best-matching view to candidates that likely show the same person, while preserving the top-ranked candidate. Since these embeddings are computed offline, we further propose an efficient variant that lets the VLM score only the top candidates and the pooling rank the rest. Experiments on CUHK-PEDES, ICFG-PEDES and RSTPReid show that VLIR surpasses existing methods in R@1 and mAP, including those with ReID-domain pre-training, and its efficient variant can outperform the fine-tuned VLM reranker on all 100 candidates in both metrics at a fraction of its GPU time.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.07281</id>
-    <title>Rethinking Drone-View Geo-Localization under Long-Term Temporal Drift</title>
-    <link href="https://arxiv.org/abs/2612.07281" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.07281" rel="related" type="application/pdf" title="PDF" />
-    <link href="https://github.com/liutao23/LT-1652" rel="related" title="Code" />
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <author>
-      <name>Tao Liu</name>
-    </author>
-    <author>
-      <name>Youwei Pang</name>
-    </author>
-    <author>
-      <name>Jiaming Zuo</name>
-    </author>
-    <author>
-      <name>Kan Ren</name>
-    </author>
-    <author>
-      <name>Xiaoqi Zhao</name>
-    </author>
-    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">Existing drone-view localization methods and benchmarks are primarily developed under single-temporal settings, implicitly assuming that each location is represented by a single contemporary satellite observation. In practice, however, satellite imagery may span years or decades, introducing substantial appearance changes that weaken cross-view correspondences. Motivated by this limitation, we rethink drone-view localization from a long-term temporal perspective. To study this problem systematically, we construct a multi-temporal extension of University-1652, termed \textbf{\ourdataset}, by collecting historical satellite imagery from 1995 to 2025, yielding 53,637 images across 1,649 locations. The benchmark preserves the location-level retrieval formulation and split assignments of retained locations, supporting evaluation with both multi-temporal galleries and individual historical references. Based on this benchmark, we propose \textbf{AGKD}, an \textbf{A}symmetric \textbf{G}eometric \textbf{K}nowledge \textbf{D}istillation framework for long-term multi-temporal cross-view localization. AGKD distills geometric correspondence cues obtained offline to guide drone-to-satellite ranking, while employing complementary identity-based supervision to enhance satellite-to-drone retrieval. Without bells and whistles, AGKD substantially outperforms representative baselines on \ourdataset. Moreover, training with multi-temporal imagery consistently enhances cross-domain generalization on real-world evaluation datasets. Our code and dataset will be publicly released at https://github.com/liutao23/LT-1652.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.07192</id>
-    <title>Zero-Shot Brain-to-Image Retrieval</title>
-    <link href="https://arxiv.org/abs/2612.07192" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.07192" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <author>
-      <name>Ester Riccardi</name>
-    </author>
-    <author>
-      <name>Benedetta Liberatori</name>
-    </author>
-    <author>
-      <name>Nicola Dall'Asen</name>
-    </author>
-    <author>
-      <name>Alix Lamouroux</name>
-    </author>
-    <author>
-      <name>Roberto Bottini</name>
-    </author>
-    <author>
-      <name>Paolo Rota</name>
-    </author>
-    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
-    <summary type="text">Brain-to-image decoding seeks to reconstruct or retrieve visual stimuli from neural activity, providing insight into how the brain encodes visual information and enabling advances in brain-computer interfaces. Most existing brain-to-image retrieval methods either train a separate model for each subject or train across subjects before fine-tuning on new individuals, which limits scalability. Few-shot methods relax this constraint, reducing the amount of data needed, but still rely on samples from each unseen subject. While recent zero-shot approaches primarily target image reconstruction, zero-shot retrieval remains challenging, with prior work requiring large-scale training data to generalize across subjects. We tackle zero-shot brain-to-image retrieval on new, unseen subjects, for which no stimulus-fMRI response pairs are required, and we present Brain-to-Image Retrieval through Distillation (BIRD). Our approach uses functional localizer (fLoc) maps as privileged information available only during training. These maps identify category-selective regions in the visual cortex, providing information about its functional organization. Knowledge is distilled from a teacher that receives these maps into a student that sees only fMRI responses, requiring neither fLoc nor subject-specific adaptation at inference. BIRD achieves state-of-the-art zero-shot retrieval both in-domain and out-of-domain. It also surpasses few-shot methods, even when using less data than they require.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.07173</id>
-    <title>Fused Multi-Latent Reasoning: Unified Multimodal Reasoning in Latent Space</title>
-    <link href="https://arxiv.org/abs/2612.07173" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.07173" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-04T00:00:00Z</published>
-    <updated>2026-12-07T00:00:00Z</updated>
-    <author>
-      <name>Tianrun Xu</name>
-    </author>
-    <author>
-      <name>Qixun Wang</name>
-    </author>
-    <author>
-      <name>Yue Sun</name>
-    </author>
-    <author>
-      <name>Yuan Wang</name>
-    </author>
-    <author>
-      <name>Fengyun Rao</name>
-    </author>
-    <author>
-      <name>Jing Lyu</name>
-    </author>
-    <author>
-      <name>Yifan Sun</name>
-    </author>
-    <author>
-      <name>Jing Liu</name>
-    </author>
-    <author>
-      <name>Feng Chen</name>
-    </author>
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <summary type="text">Vision-language reasoning often unfolds through intermediate steps that mix textual reasoning, visual evidence, and cross-modal grounding. Existing latent reasoning methods attempt to move such processes into latent space, but they typically rely on unimodal or weakly coupled supervision, leaving latent units poorly aligned with the multimodal reasoning steps they replace and prone to losing task-relevant visual evidence or semantic intent during compression. Our key insight is that high-dimensional vision-language embeddings can compress interleaved textual-visual reasoning sequences into dense representations that, after adaptation, serve as informative latent units for multimodal reasoning. In this work, we propose Fused Multi-Latent Reasoning (FMLR), a latent-space reasoning framework that learns latent units supervised by fused textual-visual step representations. By distilling step-level multimodal embeddings into latent units, FMLR enables the model to reason over implicit multimodal states. To further improve latent reasoning and control its length, we introduce Minimum-Sufficient Latent GRPO (MSL-GRPO), which combines answer correctness, threshold-based early sufficiency, and a per-unit latent cost to learn concise reasoning and explicit stopping decisions. Experiments on challenging vision-language reasoning benchmarks show that FMLR improves accuracy while producing substantially fewer output tokens than explicit-reasoning baselines. Code, standalone model weights, and full training corpora are publicly released to facilitate future research.</summary>
   </entry>
 </feed>
