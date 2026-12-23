@@ -5,11 +5,369 @@
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/" rel="alternate" type="text/html" />
   <id>https://ezharjan.github.io/DailyImageRetrievalArxiv/</id>
-  <updated>2026-12-22T14:34:22Z</updated>
+  <updated>2026-12-23T14:16:56Z</updated>
   <author>
     <name>Image Retrieval arXiv Daily</name>
   </author>
   <generator uri="https://github.com/Ezharjan/DailyImageRetrievalArxiv" version="2.0.0">daily_arxiv.py</generator>
+  <entry>
+    <id>https://arxiv.org/abs/2612.37646</id>
+    <title>Supernova: Scaling Vector Search Evaluation to 10 Billion Vectors</title>
+    <link href="https://arxiv.org/abs/2612.37646" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.37646" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Seth Ockerman</name>
+    </author>
+    <author>
+      <name>Nathan LeRoy</name>
+    </author>
+    <author>
+      <name>Athos Georgiou</name>
+    </author>
+    <author>
+      <name>Marco Vasquez</name>
+    </author>
+    <author>
+      <name>Seth Wolfgang</name>
+    </author>
+    <author>
+      <name>Kyle Chard</name>
+    </author>
+    <author>
+      <name>Matthieu Dorier</name>
+    </author>
+    <author>
+      <name>Ian Foster</name>
+    </author>
+    <author>
+      <name>Amal Gueroudji</name>
+    </author>
+    <author>
+      <name>Robert Latham</name>
+    </author>
+    <author>
+      <name>Tanwi Mallick</name>
+    </author>
+    <author>
+      <name>Alexis Musaelyan</name>
+    </author>
+    <author>
+      <name>Brian O'Grady</name>
+    </author>
+    <author>
+      <name>Song Young Oh</name>
+    </author>
+    <author>
+      <name>Robert Ross</name>
+    </author>
+    <author>
+      <name>Robert Underwood</name>
+    </author>
+    <author>
+      <name>Shivaram Venkataraman</name>
+    </author>
+    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
+    <summary type="text">Vector database (VDB) benchmarks have not kept pace with the scale and complexity of modern retrieval workloads. Many lack filtered, sparse, or multi-vector retrieval; payloads and metadata; and ground-truth results for recall evaluation. Constructing more representative benchmarks, however, is challenging. Embedding generation must scale across diverse models and frameworks, while nearest-neighbor search (NN-search) must process billions of vectors that exceed the storage capacity of a single node. To address these needs, we present Supernova, an open-source toolkit for distributed embedding generation and scalable NN-search. Using Supernova, we release three benchmarks, including Qdrant-FineWeb-10B (Q-FineWeb-10B), a 50+ TiB benchmark with 10 billion dense and 10 billion sparse vectors alongside FineWeb text and metadata. Across dense, sparse, multi-vector, and filtered search, Supernova matches or exceeds existing baselines, outperforming FAISS's and cuVS's dense search by up to 2.17x and 3.65x, respectively. Furthermore, we compute exact ground truth for 120,000 dense, sparse, and filtered queries over Q-FineWeb-10B in 41.6 minutes using 20 EC2 instances for only $32.41. Together, these results establish Supernova as a practical tool for large-scale benchmark generation and a high-performance baseline for exact search across diverse retrieval workloads.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.37547</id>
+    <title>Wasserstein-Barycenter Parts for Robust Visual Retrieval</title>
+    <link href="https://arxiv.org/abs/2612.37547" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.37547" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/technoob05/WBPrior" rel="related" title="Code" />
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Dao Sy Duy Minh</name>
+    </author>
+    <author>
+      <name>Tran Chi Nguyen</name>
+    </author>
+    <author>
+      <name>Trung-Kiet Huynh</name>
+    </author>
+    <author>
+      <name>Phu-Hoa Pham</name>
+    </author>
+    <author>
+      <name>Phu Quy Nguyen Lam</name>
+    </author>
+    <author>
+      <name>Long Tran-Thanh</name>
+    </author>
+    <category term="sketch-based-image-retrieval" label="Sketch-Based Image Retrieval" />
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Visual retrieval has to work under severe nuisance more and more often, where changes in sensor, viewpoint or modality alter the pixels but not the identity of the target. Such changes wash out texture and colour, while the layout of recurring local parts often survives. Part-based methods already find these parts, but they usually summarise each part with a single mean vector, the slot mean. We argue that this is insufficient: after this averaging step only the part mean is retained, which is not enough for accurate retrieval. To address this issue, we propose WBPrior, a lightweight plug-and-play part representation that brings a layout prior into retrieval. Each patch predicts a mean vector and a positive variance, which together define a diagonal Gaussian; the square root of the variance is a learned scale vector. Each part then becomes the 2-Wasserstein barycenter of the Gaussians assigned to it: the single Gaussian closest on average to all of them in optimal-transport distance. For diagonal Gaussians this barycenter has an exact closed form, so every part carries a mean vector and a learned scale vector with negligible additional aggregation cost. In a controlled study that changes only this step, the slot mean breaks down on corrupted images and performs worse than the global image descriptor used alone. The barycenter repairs this failure, and it helps most where appearance is most degraded. The same head makes each of seven published cross-view retrievers more robust. It is also competitive with specialised systems on drone geo-localisation, sketch retrieval and aerial-ground person re-identification. Robust retrieval depends not only on how parts are found, but also on how each part is represented.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.37443</id>
+    <title>LAMP: Language-Modulated Geometric Preservation for Multi-Modal Object Re-Identification</title>
+    <link href="https://arxiv.org/abs/2612.37443" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.37443" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/lsyck123n/LAMP" rel="related" title="Code" />
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Shuying Li</name>
+    </author>
+    <author>
+      <name>Chao Su</name>
+    </author>
+    <author>
+      <name>Yongxiang Li</name>
+    </author>
+    <author>
+      <name>Peng Hu</name>
+    </author>
+    <author>
+      <name>Dezhong Peng</name>
+    </author>
+    <author>
+      <name>Yuan Sun</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Multi-modal object Re-Identification (ReID) aims to achieve robust all-weather perception by leveraging complementary information across heterogeneous modalities. However, existing fusion methods often overlook modality quality differences, while point-wise feature alignment can suppress discriminative information and introduce cross-modal inconsistencies. We propose LAMP, a unified framework that combines language-modulated control with geometry-consistent alignment. A Semantic-Assisted Feature Encoder (SAFE) incorporates textual semantics into visual features to enhance local discriminative cues. Building on these representations, Language-Modulated Dynamic Routing (LMDR) generates modality-aware gating signals to adaptively adjust modality weights under challenging conditions. Fused Geometric Prototype Alignment (FGPA) uses Fused Gromov-Wasserstein optimal transport to establish cross-modal consensus at the identity-level relational geometry, preserving discriminative structures while mitigating cross-modal inconsistencies. Together, LMDR and FGPA improve fusion stability, structural consistency, and the discriminative capability of the model. Experiments on three multi-modal object ReID benchmarks demonstrate the effectiveness of LAMP.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.37231</id>
+    <title>HIG: A Balanced Hierarchical IVF Index for Efficient Range-Filtered Vector Search</title>
+    <link href="https://arxiv.org/abs/2612.37231" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.37231" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Sangqi Zhang</name>
+    </author>
+    <author>
+      <name>Liwei Wang</name>
+    </author>
+    <author>
+      <name>Shuhao Zhang</name>
+    </author>
+    <author>
+      <name>Yujie Shu</name>
+    </author>
+    <author>
+      <name>Qing Xie</name>
+    </author>
+    <author>
+      <name>Zhiyong Peng</name>
+    </author>
+    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
+    <summary type="text">Filtered vector search has become a fundamental capability in modern retrieval systems, as many applications need to combine semantic nearest-neighbor search with structured constraints. Applications such as online product search and RAG systems require vector indexes to serve metadata-filtered queries while incorporating incremental data. Existing hybrid indexes, however, cannot balance query performance and update throughput on such evolving workloads. To address this challenge, we propose HIG, a dynamically updatable index that augments a two-level IVF hierarchy with portal centroid graph refinement, enabling cross-partition routing repair under a fixed probing budget without vector-level graph maintenance. To quantify the query-update trade-off, we introduce the matched-recall Query-Update Geometric Mean (QUGM) as a unified metric for evaluating query-update efficiency. Experiments show that HIG achieves the highest trade-off across all three evaluated datasets, demonstrating the best overall balance between query and update performance.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.37155</id>
+    <title>How Many Frames Does It Take? A Multimodal Benchmark for Animal Video Re-Identification</title>
+    <link href="https://arxiv.org/abs/2612.37155" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.37155" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Jan Petermann</name>
+    </author>
+    <author>
+      <name>Jonas Leo Mueller</name>
+    </author>
+    <author>
+      <name>Julian Deyerler</name>
+    </author>
+    <author>
+      <name>Jonas Süskind</name>
+    </author>
+    <author>
+      <name>Ingrid Brehm</name>
+    </author>
+    <author>
+      <name>Ralph Simon</name>
+    </author>
+    <author>
+      <name>Melanie Clapham</name>
+    </author>
+    <author>
+      <name>Sara Beery</name>
+    </author>
+    <author>
+      <name>Bjoern Eskofier</name>
+    </author>
+    <author>
+      <name>Matthias Zuerl</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Re-identifying individual animals is essential for population monitoring and conservation. It remains challenging for species with few distinctive visual markings. In human re-identification (re-ID), video improves recognition over single images. Gait recognition also identifies people from silhouette and pose sequences alone. Animal re-ID, in contrast, still relies largely on single RGB images. In this work, we analyse two underexplored opportunities for improving animal re-ID, particularly for species without clear biometric markings. We first explore whether body shape and movement can identify individual animals without relying on RGB appearance. This is relevant in wildlife research, where raw footage cannot always be shared due to sensitive species locations, privacy concerns or institutional agreements. We then ask how much multiple frames can improve identification. To study both, we introduce AnimalMM-ReID, the first cross-species multimodal video re-ID benchmark with aligned RGB, silhouette and 2D pose sequences. It comprises BatMM-ID with 58 bats recorded in a controlled laboratory setting, PolarBearMM-ID with 21 polar bears recorded across seven zoos, and GrizzlyMM-ID with 43 brown bears recorded by camera traps in the wild. We construct the benchmark to require re-identification across recording nights, cameras or time periods. Our experiments show that silhouettes and 2D poses contain useful identity information across all three species, although wild brown bears remain challenging. In our controlled experiments on frozen image features, using 16 test frames instead of one improves balanced accuracy by 8.7-16.7 percentage points without retraining. Explicitly modelling frame order provides little additional benefit. We will release the shareable datasets, evaluation protocols and code.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.36947</id>
+    <title>What Lies Beyond Cross-View Correspondence? A Benchmark for Satellite-Ground Observation Aggregation and Urban Modeling</title>
+    <link href="https://arxiv.org/abs/2612.36947" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.36947" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Panwang Xia</name>
+    </author>
+    <author>
+      <name>Qiong Wu</name>
+    </author>
+    <author>
+      <name>Pufeng Huang</name>
+    </author>
+    <author>
+      <name>Changjun Zhu</name>
+    </author>
+    <author>
+      <name>Yi Liu</name>
+    </author>
+    <author>
+      <name>Mingtao Xiong</name>
+    </author>
+    <author>
+      <name>Zhi Zheng</name>
+    </author>
+    <author>
+      <name>Yongjun Zhang</name>
+    </author>
+    <author>
+      <name>Yi Wan</name>
+    </author>
+    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
+    <summary type="text">Satellite and ground imagery provide complementary views of urban environments, yet their joint use requires reliable geometric relationships across viewpoints. While existing cross-view benchmarks have substantially advanced image retrieval and localization, their evaluation protocols primarily focus on establishing correspondences and estimating camera poses, with limited emphasis on organizing spatially aligned observations for broader geographic applications. Beyond localization, an important question remains: how can dispersed cross-view observations be reliably aligned and assembled to support urban modeling and analysis? We introduce a benchmark and a standardized construction protocol for aggregating satellite and ground observations into shared geographic scenes. Using dense aerially reconstructed point clouds as a common 3D reference, the protocol refines ground-camera poses and aligns satellite imagery within a unified coordinate system. It further establishes consistent procedures for observation organization, registration provenance, and quality control, enabling reproducible construction and extension to additional regions. Building on this foundation, we benchmark cross-view retrieval and metric localization to evaluate the spatial associations underlying data aggregation. We further investigate regional 3D generation and reconstruction to examine how geometrically aligned ground observations can complement satellite imagery for urban modeling. Together, our benchmark and construction protocol provide a reusable foundation for extending cross-view research from correspondence and localization toward the aggregation and joint use of geographic observations.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.36846</id>
+    <title>R2Loc: Raster-and-Ray Geometry for Feed-Forward UAV-to-Map Localization</title>
+    <link href="https://arxiv.org/abs/2612.36846" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.36846" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/UAV-AVL/R2Loc" rel="related" title="Code" />
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Yibin Ye</name>
+    </author>
+    <author>
+      <name>Xichao Teng</name>
+    </author>
+    <author>
+      <name>Shuo Chen</name>
+    </author>
+    <author>
+      <name>Xiaokai Song</name>
+    </author>
+    <author>
+      <name>Qifeng Yu</name>
+    </author>
+    <author>
+      <name>Zhang Li</name>
+    </author>
+    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
+    <summary type="text">Absolute visual localization enables UAVs to estimate their global pose in GNSS-denied environments. A common setting is to localize an onboard UAV image against a georeferenced map, such as a digital orthophoto map (DOM) or satellite map. Existing approaches typically rely on image retrieval, feature matching, and geometric pose estimation, requiring multiple processing stages. Feed-forward pose regression offers a more direct alternative, but existing models are primarily designed for perspective-to-perspective settings and do not explicitly model the asymmetric geometry of UAV-to-map localization. We present R2Loc, a Raster-and-Ray framework tailored to this asymmetry. R2Loc encodes reference-map tokens using local metric raster coordinates and UAV-image tokens using camera rays derived from known intrinsics. Lightweight visual-conditioned gates adaptively integrate these complementary geometric representations with visual features to directly regress metric horizontal position and full 3D orientation, without requiring additional 3D scene geometry at inference. To improve robustness to uncertain pose priors, we further introduce Pose-Prior Uncertainty-Aware Pair Construction, which diversifies training pairs across candidate-map extents and footprint overlaps. Experiments across six datasets demonstrate competitive localization accuracy, robustness to uncertain pose priors, and promising zero-shot generalization. In the comparative evaluation, R2Loc achieves a 2.7x inference speedup over RoMa v2-based localization. Code will be released at https://github.com/UAV-AVL/R2Loc.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.36485</id>
+    <title>Counterfactual Sparse Matching for Shift-Robust Retrieval in Camera Networks</title>
+    <link href="https://arxiv.org/abs/2612.36485" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.36485" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Guangyuan Dong</name>
+    </author>
+    <author>
+      <name>Jiaxin Zhang</name>
+    </author>
+    <author>
+      <name>Zihao Li</name>
+    </author>
+    <author>
+      <name>Fei Shen</name>
+    </author>
+    <author>
+      <name>Sami Dhahbi</name>
+    </author>
+    <author>
+      <name>Bouthaina Dammak</name>
+    </author>
+    <author>
+      <name>Yu Wang</name>
+    </author>
+    <author>
+      <name>Lei Liu</name>
+    </author>
+    <author>
+      <name>Zepeng Chen</name>
+    </author>
+    <author>
+      <name>Xuehao Zhou</name>
+    </author>
+    <author>
+      <name>Zhen Tian</name>
+    </author>
+    <author>
+      <name>Yizhen Li</name>
+    </author>
+    <author>
+      <name>Bingchen Liu</name>
+    </author>
+    <author>
+      <name>Zhengshan Wang</name>
+    </author>
+    <author>
+      <name>Han Sai</name>
+    </author>
+    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
+    <summary type="text">Visual sensing in the Internet of Things runs through retrieval: a frozen vision-language embedding recalls candidate camera frames for a text query or an automatic alert, and a reranker orders them. The reranker confuses images that share a scene and differ in one relation, and mistakes a change of illumination, camera, or sensor for a change of event, because a dense similarity sums evidence over every embedding coordinate and the environment occupies more of them than the event. We propose CoMPASS, a reranker trained with paired interventions: environment twins, from synchronized cameras and validated image edits, hold the event fixed and change the environment; event twins do the reverse. Two twin objectives supply the robustness to environment shift, prototype-routed sparse supports make the scorer cacheable and enlarge that robustness, and an interventional margin with deferral turns the score into an alert decision solved as a constrained programme. Across traffic and multiview camera networks with held-out colour and thermal cameras, other sites, real adverse weather, and million-frame galleries, CoMPASS gains most where the environment shifts: at thresholds fixed on validation it lowers the false-alert rate on shifted cameras from 22.3% to 13.5%, at 46 ms per query from an 8 KB cache on a Jetson Orin NX. Applied unchanged to cervical cytology, where stain and optics stand in for weather and sensor, the recipe transfers across datasets.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.36185</id>
+    <title>Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension</title>
+    <link href="https://arxiv.org/abs/2612.36185" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.36185" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-22T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Maoliang Li</name>
+    </author>
+    <author>
+      <name>Zimo Guo</name>
+    </author>
+    <author>
+      <name>Jiayu Chen</name>
+    </author>
+    <author>
+      <name>Hailong Zou</name>
+    </author>
+    <author>
+      <name>Zihao Zheng</name>
+    </author>
+    <author>
+      <name>Chenren Xu</name>
+    </author>
+    <author>
+      <name>Xiang Chen</name>
+    </author>
+    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
+    <summary type="text">Personal on-device agents continuously accumulate embeddings that outgrow mobile DRAM, forcing approximate nearest neighbor search (ANNS) onto flash storage. Storage I/O dominates latency and exposes a fundamental tension between online adaptivity and flash efficiency: prior systems either lock reads to full vectors and static budgets, or use fine-grained pruning that fails to yield flash speedups. We observe that Matryoshka Representation Learning bridges this gap through progressive nested levels aligned with flash blocks. We present \textsc{MAD-ANNS}, an on-device ANNS engine co-designing prefix-guided progressive search, combining prefix-only navigation, calibrated cross-level early stopping and staged reranking, and decoupled residual refinement, with a flash-aligned runtime featuring graph-ordered tiered storage, stage-aware prefetching, and shared caching with cross-query reuse. Across mobile and desktop platforms, \textsc{MAD-ANNS} reduces latency by up to $7.36\times$ over widely-adopted systems at matched recall and DRAM budgets.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.35915</id>
+    <title>The Art of Multi-Modal RAG Search in Vector-Relational Databases: a Systematic Evaluation</title>
+    <link href="https://arxiv.org/abs/2612.35915" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.35915" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-21T00:00:00Z</published>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <author>
+      <name>Suchitra Roy</name>
+    </author>
+    <author>
+      <name>Suprio Ray</name>
+    </author>
+    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
+    <category term="visual-document-retrieval-rag" label="Visual Document Retrieval &amp; Multimodal RAG" />
+    <summary type="text">The ever-growing volumes of unstructured data, often associated with different modalities, necessitate efficient management of such data. Traditional relational databases are not well-suited for managing and querying multi-modal unstructured data. Advances in Large Language Model (LLM) have ushered in a new paradigm that enables natural language processing tasks on unstructured text. Since LLMs are susceptible to `hallucination', Retrieval Augmented Generation (RAG) guided by vector indexes has emerged as a key enabler for LLM oriented data analysis. Consequently, several specialized vector database systems have been proposed. However, maintaining different data systems for different data tasks is fraught with challenges. A unified vector-relational database can offer the best of both worlds and hence may be preferable over custom solutions. Although vector-relational databases, based on vector extensions, have been introduced recently, their functionalities and performance vary widely. Recent innovations in LLMs technology have led to Vision-Language Models (VLMs) that can incorporate visual inputs. This has opened up new possibilities for analyzing multimedia data, besides text, through multi-modal retrieval. In this paper, we present a multi-faceted and systematic experimental evaluation of VLM supported multi-modal RAG search with two open-source vector-relational databases. For our experimental analysis, we utilize an AI-assisted personalized nutrition application that we have developed, as well as a synthetic dataset with different data volumes to evaluate the scalability. Our study reveals several interesting findings and a few issues with existing systems, and it points to some future research directions.</summary>
+  </entry>
   <entry>
     <id>https://arxiv.org/abs/2612.35470</id>
     <title>LoupeAD: Training-Free Matched-Window Retrieval for Few-Shot Industrial Anomaly Detection</title>
@@ -2207,284 +2565,5 @@
     </author>
     <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
     <summary type="text">Cross-view object geo-localization (CVOGL) aims to locate a target in a satellite reference image, as specified by a point prompt in a ground- or drone-view query image. Despite advances in localization accuracy, whether correct predictions genuinely rely on task-required target-defining information remains insufficiently investigated. We find that models can still correctly localize the original target on a substantial subset of originally correct samples even when the query image, point prompt, or both are replaced with constant-valued or mismatched inputs. We refer to this discrepancy between localization correctness and task-consistent input dependencies as task-level reasoning shortcuts. We formally characterize these shortcuts from the task definition, establish an input intervention framework with the standardized one diagnostic protocol, and introduce the Shortcut Retention Rate (SR) to categorize and quantify shortcut behaviors. Evaluations on four benchmarks (CVOGL, CMA-Loc, VIGOR-Building, and CMLocation) confirm their existence and reveal varying severity across models and datasets. We further investigate potential contributing factors from both data and model perspectives. To mitigate these shortcuts, we propose Factual-Counterfactual Differential Learning (FCDL), which strengthens models' reliance on target-defining information by contrasting localization responses at the ground-truth target location between matched and mismatched query-prompt pairs. Experiments show that FCDL substantially reduces shortcut retention while generally maintaining or improving complete-input localization accuracy. Nevertheless, residual shortcuts indicate that this issue remains unresolved. Our findings highlight the need to evaluate not only localization correctness but also whether predictions rely on the target-defining information required by the task.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.14953</id>
-    <title>LoViS: Low-Resolution Adversarial Views with Full-Resolution Semantics for Robust CLIP</title>
-    <link href="https://arxiv.org/abs/2612.14953" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.14953" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <author>
-      <name>Wenxuan Wang</name>
-    </author>
-    <author>
-      <name>Chenglei Wang</name>
-    </author>
-    <author>
-      <name>Hanjie Wang</name>
-    </author>
-    <author>
-      <name>Chenhao Pang</name>
-    </author>
-    <author>
-      <name>Xuelin Qian</name>
-    </author>
-    <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
-    <summary type="text">Vision-language models such as CLIP recognize unseen categories zero-shot, yet small adversarial perturbations of the input image can break the image-text match and alter their predictions. Adversarial fine-tuning improves CLIP's robustness by training its image encoder on perturbed images, but often compromises clean accuracy and zero-shot generalization. We find that resolution plays two distinct roles in adversarial fine-tuning: low-resolution views benefit robustness learning, whereas full-resolution images provide more reliable semantic targets. However, most existing methods use a single resolution for both the training inputs and the semantic targets. We therefore propose LoViS, which separates the resolutions used for adversarial view construction and semantic supervision. LoViS randomly down-samples training images with probability 0.5, generates adversarial examples on the resulting views, and aligns the student's class- and word-level predictions with those of a frozen CLIP teacher on the original full-resolution images. Experiments on 14 datasets show that LoViS achieves state-of-the-art clean accuracy and robust accuracy under PGD, CW, and AutoAttack.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.14662</id>
-    <title>EpisodicBench: Do Multimodal Embedding Models Really Understand Videos?</title>
-    <link href="https://arxiv.org/abs/2612.14662" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.14662" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <author>
-      <name>Yu Huang</name>
-    </author>
-    <author>
-      <name>Yibo Yan</name>
-    </author>
-    <author>
-      <name>Jiejian Zhang</name>
-    </author>
-    <author>
-      <name>Jiahao Huo</name>
-    </author>
-    <author>
-      <name>Yi Cao</name>
-    </author>
-    <author>
-      <name>Mingdong Ou</name>
-    </author>
-    <author>
-      <name>Jungang Li</name>
-    </author>
-    <author>
-      <name>Hanqian Li</name>
-    </author>
-    <author>
-      <name>Yonghua Hei</name>
-    </author>
-    <author>
-      <name>Haowen Xiang</name>
-    </author>
-    <author>
-      <name>Xuming Hu</name>
-    </author>
-    <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <summary type="text">Existing video retrieval benchmarks primarily evaluate whether models can match textual descriptions with visual content. However, in real-world, people rarely search for videos by recalling literal descriptions. Instead, they retrieve videos by remembering meaningful and abstractive episodes. Since multimodal embedding models has become the dominant component in modern retrieval system, the discrepancy raises a fundamental question: \textit{Do they truly understand videos like human beings?} To answer this question, we introduce \textbf{EpisodicBench}, the \textit{first} benchmark to systematically evaluate the capability of MLLM-based embedding models to represent complex video semantics under the \textbf{Partially Relevant Video Retrieval} (PRVR) setting. EpisodicBench contains diverse untrimmed videos spanning multiple domains and pairs them with episodic queries derived from temporally grounded dense captions. Unlike conventional description level queries, episodic queries evaluate whether the embedded representation can capture implicit intentions, causal relations, and high level semantics beyond explicit visual observations. Experimental results demonstrate that current state-of-the-art multimodal embedding models still struggle to retrieve videos from such episodic queries, since \textbf{none of them achieves an R@1 above 50\%}. Further analyses examine the impact of the audio modality and different query characteristics and video properties, revealing key challenges for video retrieval beyond description matching.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.14609</id>
-    <title>Not All Source Data Transfer Equally: In-Run Target-Conditioned Source Data Valuation and Reweighting for UDA Person Re-Identification</title>
-    <link href="https://arxiv.org/abs/2612.14609" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.14609" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <author>
-      <name>Yujia Zhang</name>
-    </author>
-    <author>
-      <name>Yongfei Zhang</name>
-    </author>
-    <author>
-      <name>Changxiao Ma</name>
-    </author>
-    <author>
-      <name>Yuzhuo Ma</name>
-    </author>
-    <author>
-      <name>Haoxuan Xu</name>
-    </author>
-    <author>
-      <name>Hangyuan Yang</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Unsupervised domain adaptive person re-identification (UDA ReID) is commonly framed as target pseudo-label refinement. Yet target clusters are initialized and repeatedly reshaped by labeled source supervision. We argue that source utility is neither intrinsic nor static: a source unit can be discriminative in its home domain while inducing misleading cross-camera neighborhoods or unstable associations in the target domain, and its effect may change as adaptation progresses. Existing methods nevertheless treat source data as a fixed and uniformly beneficial resource, overlooking both target-conditioned and temporal mismatches. We propose Dual-Utility Source Valuation (DUSV), an in-run framework that advances source data optimization along three dimensions: from source-only to joint source-target utility, from identity-level to camera-aware identity-camera units, and from static scoring to checkpoint-local estimation. DUSV formulates Source Discriminative Energy (SDE) and Target Structural Energy (TSE) to characterize source reliability and evolving target structure, respectively. In-Run Structural Response Estimation (ISRE) estimates these effects along one valuation trajectory. Promote-Retain-Suppress (PRS) converts recent responses into source replay weights. A fresh adaptation run applies these weights and routes them to target pseudo-clusters. Across UDA ReID hosts, gains over the corresponding host reach 4.0 mAP and 5.7 Rank-1 points. On Market-1501$\rightarrow$MSMT17 with TransReID, DUSV gains 0.66 mAP and 0.99 Rank-1 points over KAIROS.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.14524</id>
-    <title>GeoRefiner: Ephemeris- and Attitude-Free Georeferencing of Satellite Imagery via Deep Feature Matching and Rational Function Models</title>
-    <link href="https://arxiv.org/abs/2612.14524" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.14524" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <author>
-      <name>Luca Marini</name>
-    </author>
-    <author>
-      <name>Joris Timmermans</name>
-    </author>
-    <author>
-      <name>Gabriele Meoni</name>
-    </author>
-    <author>
-      <name>Jian Guo</name>
-    </author>
-    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">Small satellites often lack accurate geolocation, limiting their use in precision Earth observation applications such as disaster monitoring. For PhiSat-2, the observed onboard georeferencing errors reach 5.6-35.9 km. We present GeoRefiner, a largely automated pipeline that corrects these errors without satellite ephemeris, attitude records, a sensor model or manually collected ground control points. GeoRefiner matches each tile against a temporally close Sentinel-2 L1C reference with deep feature matchers, assigns each correspondence a digital elevation model (DEM) height and fits a 3D rational function model (RFM) with height-free denominators from scratch. Because the correspondences contain many outliers, hypotheses are generated with a six-point first-order RFM and the full model is estimated by local optimization (RFM1-LO). Per-pixel georeferencing maps are obtained by inverting the RFM, and monotonicity-constrained refinement (MCR) replaces local coordinate reversals. On seven PhiSat-2 tiles spanning coastal, urban, arid, forested and mountainous terrain, evaluated at 13-15 independent check points per tile, GeoRefiner reduces the RMSE with respect to Sentinel-2 to 4.9-18.4 m (mean 10.6 m). Among nine sparse and dense matchers, only RoMa stays below 19 m at every site. Compared with RANSAC on the full RFM, RFM1-LO lowers the error in most matcher-site pairs and halves RoMa's worst-site error. DEM heights reduce the error 20-fold on Alpine terrain viewed about 12° off nadir, whereas an optional water filter and MCR bring no significant gain.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.14382</id>
-    <title>GMM-RAG:A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding</title>
-    <link href="https://arxiv.org/abs/2612.14382" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.14382" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <author>
-      <name>Jie Wang</name>
-    </author>
-    <author>
-      <name>Honghua Huang</name>
-    </author>
-    <author>
-      <name>Xi Ge</name>
-    </author>
-    <author>
-      <name>Jianhui Su</name>
-    </author>
-    <author>
-      <name>Wen Liu</name>
-    </author>
-    <author>
-      <name>Shiguo Lian</name>
-    </author>
-    <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <category term="visual-document-retrieval-rag" label="Visual Document Retrieval &amp; Multimodal RAG" />
-    <summary type="text">Retrieval-Augmented Generation (RAG) has emerged as a powerful paradigm for enhancing the factual accuracy and interpretability of Large Language Models (LLMs). However, existing RAG frameworks predominantly focus on unimodal (text-only) retrieval, failing to fully exploit the implicit and relational features of multimodal data. To address this limitation, we propose GM-RAG, a novel Cross-Modal Retrieval-Augmented Generation Framework with Knowledge Graph Enhancement and Unified Multimodal Embedding. Within this framework, a novel Unified Multimodal Embedding module is introduced, which leverages state-of-the-art open-source multimodal embedding models to seamlessly map diverse modalities - including text, images, and videos - into a shared, high-dimensional semantic space. This unified representation effectively bridges the cross-modal semantic gap, enabling direct and precise similarity calculations between heterogeneous data types. Furthermore, we incorporate a graph enhancement mechanism to enrich the retrieved contexts with structured relational information, thereby significantly improving the model's reasoning capabilities. Extensive experiments demonstrate that our framework achieves superior performance compared to existing methods. The studies confirm the effectiveness of both the unified embedding strategy and the graph-enhanced retrieval. This work provides a robust and efficient MultiModal-RAG solution for next-generation multimodal AI systems.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.14272</id>
-    <title>Beyond Shared Metrics: Learning Target-Aware Metrics for Protein-Ligand Affinity Ranking</title>
-    <link href="https://arxiv.org/abs/2612.14272" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.14272" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <author>
-      <name>Kelin Wu</name>
-    </author>
-    <author>
-      <name>Xin Hong</name>
-    </author>
-    <author>
-      <name>Jingbo Hu</name>
-    </author>
-    <author>
-      <name>Yanyan Lan</name>
-    </author>
-    <category term="fine-grained-metric-learning" label="Fine-Grained Retrieval &amp; Metric Learning" />
-    <summary type="text">Protein--ligand affinity ranking is a fundamental task in drug discovery, where candidate molecules are prioritized according to their relative binding affinity for a given target. Recent protein--ligand retrieval models have substantially improved representation learning, yet they all rely on a shared scoring metric across protein targets. This assumption overlooks the heterogeneous criteria by which different targets distinguish ligand variations. We show theoretically that, as target-specific ranking preferences become increasingly heterogeneous, no single shared metric can simultaneously satisfy all protein targets. Motivated by this insight, we propose DrugLens, a target-aware scoring framework that preserves a shared Lorentz representation space while learning lightweight target-aware metrics through target-conditioned adaptation. Extensive experiments demonstrate that DrugLens establishes state-of-the-art performance on affinity-ranking benchmarks, improves activity-cliff prediction, and efficiently adapts to previously unseen protein targets using only five labeled ligands, highlighting the practical value of target-aware metrics for drug discovery.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.14262</id>
-    <title>Data-Efficient Attribute Classification for Wildlife Re-Identification with Vision Foundation Models</title>
-    <link href="https://arxiv.org/abs/2612.14262" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.14262" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <author>
-      <name>Ankit Kumar Upadhyay</name>
-    </author>
-    <author>
-      <name>Fedor Zolotarev</name>
-    </author>
-    <author>
-      <name>Ekaterina Nepovinnykh</name>
-    </author>
-    <author>
-      <name>David Kimiti</name>
-    </author>
-    <author>
-      <name>Martha Fischer</name>
-    </author>
-    <author>
-      <name>Daniel Rubenstein</name>
-    </author>
-    <author>
-      <name>Charles V. Stewart</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Photographic re-identification (re-ID) supports wildlife censuses by matching individuals across images, but upstream classifiers must first determine which detections are usable. Viewpoint (VP) classification groups detections by the visible side so that only same-side annotations are compared. Census-annotation (CA) classification retains annotations whose identifying region is visible, sharp, and unoccluded enough for reliable matching. Conventional pipelines train a separate convolutional network for each task and species, requiring labelled data and GPU retraining. We instead use SAM 3 and a frozen DINOv3 vision transformer to embed each animal and fit only a lightweight CPU classifier. We compare full crops with background-masked crops. Across eight species, seven public datasets, and 13 task settings, our approach reaches within 0.03 of full-data macro F1 using 66-1,560 annotations; six of nine terrestrial settings require at most 286. At a shared performance target, when both approaches use the same masked or unmasked crops, it requires fewer annotations than fine-tuned CNNs in 10 of 13 settings, ties in two, and requires more in one. Its full-data F1 is higher in eight of nine terrestrial settings and remains within 0.03 of the CNN in all four aquatic settings. Under matched source-target preprocessing, masked pipelines score numerically higher in all three zero-shot tests, but the difference ranges from 0.007 F1 for same-species dataset transfer to 0.257 when both dataset and species change; cross-event and cross-county CA transfer scores 0.864 versus 0.835 macro F1. Frozen foundation features are thus a data-efficient alternative to end-to-end CNN fine-tuning, while the choice between masked and unmasked inputs should be made using validation data.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.14150</id>
-    <title>RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data</title>
-    <link href="https://arxiv.org/abs/2612.14150" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.14150" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-09T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <author>
-      <name>Shahira K. C.</name>
-    </author>
-    <author>
-      <name>Abhimanyu Prajapati</name>
-    </author>
-    <author>
-      <name>Sai Jagarlamudi</name>
-    </author>
-    <author>
-      <name>Sagar Bisht</name>
-    </author>
-    <author>
-      <name>Koleti Yashwanth Chowdary</name>
-    </author>
-    <author>
-      <name>C. Krishna Mohan</name>
-    </author>
-    <category term="visual-document-retrieval-rag" label="Visual Document Retrieval &amp; Multimodal RAG" />
-    <summary type="text">Vision Language Models (VLMs) have extensive clinical applications, resulting in an increasing demand for medical VLMs. Despite their promising results, VLMs are susceptible to hallucinations that are clinically dangerous and poorly captured by text generation metrics. Retrieval augmented generation (RAG) helps in reducing hallucinations by incorporating relevant external knowledge during the autoregressive generation process. In this work, we use Visual RAG (VRAG) on the CheXpert Plus corpus with LLaVA 1.5-7B as the backbone, and measure hallucination directly through a controlled probing protocol. This framework takes an X-ray image as input to perform visual question answering (VQA) and medical report generation alongside mitigating hallucinations in the VLMs. LLaVA is first finetuned on frontal chest X-ray images paired with their raw reports, and then trained for VRAG. VQA test pairs are automatically constructed from the radiology reports, and three models are evaluated: a base model, a domain adapted model, and a VRAG finetuned model. All are evaluated under three retrieval conditions: no retrieval, VRAG retrieval, and a random-retrieval control. On CheXpert Plus, V-RAG finetuning with retrieval raises finding level precision from 0.549 to 0.844 and MCC from +0.159 to +0.472, corresponding to a reduction in the hallucination rate from 45.1% to 15.6%; the ordering no-retrieval &lt; random &lt; VRAG holds for both trained models on CheXpert Plus, MIMIC-CXR and IU X-Ray datasets. We found that retrieval relevance with visual grounding drives hallucination reduction. The generated reports are further grounded visually using MAIRA-2, which localizes the image region of each finding so that human evaluators can verify the reports in an interactive application we developed. We further use Reinforcement Learning with Verifiable Reward (RLVR) to reason about when retrieval is worth invoking.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.14102</id>
-    <title>Ultralytics Tracker: Online Multi-Object Tracking with Detector-Native Appearance and Motion Uncertainty</title>
-    <link href="https://arxiv.org/abs/2612.14102" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.14102" rel="related" type="application/pdf" title="PDF" />
-    <link href="https://github.com/ultralytics/ultralytics" rel="related" title="Code" />
-    <published>2026-12-08T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <author>
-      <name>Glenn Jocher</name>
-    </author>
-    <author>
-      <name>Jing Qiu</name>
-    </author>
-    <author>
-      <name>Fatih Cagatay Akyon</name>
-    </author>
-    <author>
-      <name>Muhammet Esat Kalfaoglu</name>
-    </author>
-    <author>
-      <name>Mengyu Liu</name>
-    </author>
-    <author>
-      <name>Bowei Hou</name>
-    </author>
-    <author>
-      <name>Onuralp Sezer</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Ultralytics develops YOLO, its inference runtime, and Ultralytics Tracker as one system. The tracker samples four points per box from detector features, so re-identification needs no separate encoder or training. It estimates diagonal appearance covariance online, grows it during gaps, and compares returns with track and scene distributions. Finer per-point descriptors rank known candidates. A damped motion filter propagates box uncertainty. We compare seven presets on five datasets with YOLO26n and YOLO26x and all five sizes on MOT17. Ultralytics Tracker leads IDF1 and HOTA in all six development groups with YOLO26x and in four with YOLO26n. Its YOLO26x MOT17 lead depends on extra low-confidence candidates. On MOT20, it has the lowest median latency at every size. Code is at https://github.com/ultralytics/ultralytics</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.14076</id>
-    <title>Evaluating Vector Search at Fixed Retrieval Quality: A Cross-Architecture CPU Benchmark of ANN Libraries</title>
-    <link href="https://arxiv.org/abs/2612.14076" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.14076" rel="related" type="application/pdf" title="PDF" />
-    <link href="https://github.com/mrsladoje/sweet-search" rel="related" title="Code" />
-    <published>2026-12-08T00:00:00Z</published>
-    <updated>2026-12-10T00:00:00Z</updated>
-    <author>
-      <name>Marko Sladojevic</name>
-    </author>
-    <author>
-      <name>Marko Arsenović</name>
-    </author>
-    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
-    <summary type="text">Approximate nearest-neighbour indexes are usually compared at a recall target, although applications see the retrieval quality of the final ranking; on code search, recall misjudged that quality in both directions (exploratory). We therefore hold each system to its fastest configuration that keeps 99% of exact-search MRR@10 or nDCG@10 on development queries by a bootstrap lower bound, frozen before any held-out query runs; this selects configurations and guarantees nothing for new queries. Our system, sweet-ANN from the open-source sweet-search engine, finds candidates with binary codes (an exact scan up to 150k vectors, an HNSW walk above) and rescores them. It is compared with six libraries (FAISS, USearch, hnswlib, ScaNN, DiskANN and Intel SVS) on five x86 and ARM CPUs, one query at a time on one core. In a pre-registered replication on two fresh sets of 0.5M and 1M vectors, with one embedding model and three cloud CPUs, it was faster than the dev-fastest library in all six latency tests under the declared page-fault rule (1.45-2.83x), also with the index preloaded (post hoc). Faster and non-inferior together held in three of six tests, all on MS MARCO; on CQADupStack neither our system nor the selected libraries kept 99% by the held-out bound. The harness, frozen configurations and records are released.</summary>
   </entry>
 </feed>
