@@ -4,8 +4,8 @@ layout: papers
 title: Papers
 nav_order: 1
 permalink: /
-description: "Daily-updated arXiv papers on image retrieval and visual search, organized by research topic. 3,449 papers across 13 topics."
-last_updated: "2026-12-24"
-paper_count: 3449
+description: "Daily-updated arXiv papers on image retrieval and visual search, organized by research topic. 3,454 papers across 13 topics."
+last_updated: "2026-12-25"
+paper_count: 3454
 topic_count: 13
 ---

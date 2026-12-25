@@ -5,11 +5,113 @@
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/" rel="alternate" type="text/html" />
   <id>https://ezharjan.github.io/DailyImageRetrievalArxiv/</id>
-  <updated>2026-12-24T14:19:01Z</updated>
+  <updated>2026-12-25T14:15:41Z</updated>
   <author>
     <name>Image Retrieval arXiv Daily</name>
   </author>
   <generator uri="https://github.com/Ezharjan/DailyImageRetrievalArxiv" version="2.0.0">daily_arxiv.py</generator>
+  <entry>
+    <id>https://arxiv.org/abs/2612.41272</id>
+    <title>Semantically-guided Dynamic Metric Learning for Zero-Shot Urban Traffic State Inference: Leveraging LLM-Augmented Knowledge Graphs</title>
+    <link href="https://arxiv.org/abs/2612.41272" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.41272" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author>
+      <name>Guilong Li</name>
+    </author>
+    <author>
+      <name>Qionghua Liao</name>
+    </author>
+    <author>
+      <name>Junlin He</name>
+    </author>
+    <author>
+      <name>Hanyu Sun</name>
+    </author>
+    <author>
+      <name>Zihan Wan</name>
+    </author>
+    <author>
+      <name>Wei Ma</name>
+    </author>
+    <category term="fine-grained-metric-learning" label="Fine-Grained Retrieval &amp; Metric Learning" />
+    <summary type="text">Comprehensive traffic state awareness is essential for modern transportation management, yet full sensor coverage across urban transportation systems remains impractical due to cost constraints. To bridge this gap, this study targets zero-shot urban traffic state inference for unseen nodes lacking detector deployment by proposing a Semantically-guided Dynamic Metric Learning (SDML) framework. Unlike existing methods tied to spatial proximity, SDML constructs a Large Language Model (LLM)-augmented Knowledge Graph (KG) to model traffic nodes as semantic entities within the heterogeneous contexts shaping urban traffic dynamics. It synergizes structured KG representation with the powerful semantic reasoning of LLMs, yielding semantic embeddings as node priors through KG embedding techniques. Building upon these priors, SDML develops a dynamic metric learning model that characterizes traffic state similarities between nodes within a latent metric space. To capture time-varying traffic state correlations among nodes, this model extends conventional metric learning by conditioning learned metrics on temporal contexts, enabling dynamic similarity quantification. The similarity-based formulation inherits the strong generalization capability of metric learning, while achieving remarkable superiority in computational complexity, inference efficiency and model interpretability. Validation on real-world traffic flow and parking datasets demonstrates that SDML outperforms state-of-the-art baselines, including LLM-based approaches. Furthermore, its lightweight design enables millisecond-level inference at low computational cost, especially compared with methods that require LLMs at inference time.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.40938</id>
+    <title>Improving DiskANN Search Throughput with Residual Quantization, Query-Dependent Entry Points, and Block Reuse</title>
+    <link href="https://arxiv.org/abs/2612.40938" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.40938" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author>
+      <name>Denis Zubarev</name>
+    </author>
+    <author>
+      <name>Dmitry Devyatkin</name>
+    </author>
+    <author>
+      <name>Sergey Volkov</name>
+    </author>
+    <author>
+      <name>Alexander Naumchev</name>
+    </author>
+    <author>
+      <name>Ilya Sochenkov</name>
+    </author>
+    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
+    <summary type="text">DiskANN enables approximate nearest neighbor search on datasets that exceed main memory capacity by storing the search graph on disk. We present a set of complementary extensions to DiskANN to improve search throughput, with a focus on offline batch processing. We combine residual quantization, which improves candidate distance estimates without increasing the per-vector code size, with query-dependent entry points that allow search to bypass the initial traversal from a medoid. We also implement locality-aware block placement and two strategies for reusing retrieved nodes: query-local caching and immediate neighborhood expansion. We add support for larger blocks and additional lightweight on-disk vector codecs to fit more nodes per block and increase opportunities for reuse. We integrate asynchronous I/O into the search loop to help offset the additional computational cost by overlapping traversal with disk reads. We evaluate combined configurations against corresponding DiskANN baselines on four datasets containing up to one billion vectors, using graphs constructed with Vamana and CAGRA. Even with the original disk layout, the enhanced traversal configuration reduces logical reads per query by approximately 15-44%. At dataset-specific recall@10 targets, the selected configurations achieve 1.45-3.11x the throughput of their baselines on Vamana-built graphs and 1.56-3.63x on CAGRA-built graphs. We publicly release our implementation, benchmark framework, configurations, and experimental results.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.40914</id>
+    <title>AGyS: A Two-Stage Method for Ancient Glyph Instance Search</title>
+    <link href="https://arxiv.org/abs/2612.40914" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.40914" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/H-xie/AGyS" rel="related" title="Code" />
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author>
+      <name>Haiwen Xie</name>
+    </author>
+    <author>
+      <name>Lan Lin</name>
+    </author>
+    <category term="instance-landmark-retrieval" label="Instance-Level &amp; Landmark Retrieval" />
+    <summary type="text">To assess another scholar's proposed interpretation of a character on a bamboo or wooden slip (jiandu), readers need to examine the cited glyph in context. Given only a crop from an article, how can readers quickly find the source scan in a large digital archive and locate the glyph on it? We call this task glyph instance search. Our method, Ancient Glyph Search (AGyS), keeps low-confidence detections when indexing scans to avoid losing the source. Using crops from multiple detectors, we train a Transformer encoder to match different views of one instance and distinguish it from other instances of the same character. AGyS ranks candidates by cosine similarity between query and candidate embeddings. On DeepJiandu, AGyS achieves a Top-1 hit rate of 98.06% and a Top-5 hit rate of 98.88%. To make this search method widely available to paleographers, we developed Jiandu Reader, a desktop application based on AGyS. We plan to distribute it free of charge to the academic community. For the AGyS code, see https://github.com/H-xie/AGyS.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.40654</id>
+    <title>Scout: Knowledge-Grounded, Telemetry-Gated Multi-Agent Bug Finding for a Production DBMS</title>
+    <link href="https://arxiv.org/abs/2612.40654" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.40654" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-24T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author>
+      <name>Jyoti Leeka</name>
+    </author>
+    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
+    <summary type="text">Large database management systems accumulate faults across query optimization, execution, storage, recovery, and cloud-service boundaries. Synthetic testing provides executable oracles, while production telemetry shows customer exposure, but neither alone connects a suspicious implementation path to a reproducible, prioritized, independently reviewed engineering change. We present Regression Scout, a deployed workflow combining feature-specific telemetry ontologies, code knowledge graphs, incident and retrospective knowledge, parallel bug-hunting agents, independent tester agents, isolated DBMS reproduction, duplicate detection, and a production-evidence gate. The gate permits a defect to be rated High or Critical only when production telemetry shows its symptom or exact trigger, with a narrow exception for code-proven security defects. In an observational deployment on Microsoft SQL Server, 47 runs produced 679 candidate records. Independent testers confirmed 372 defects; 73 candidates were duplicates and 177 remained below the publication threshold. The current evidence policy classified 166 confirmed defects for filing: 127 High and 39 Critical, spanning 68 features in seven engine areas. Of these, 145 had production telemetry evidence and 21 used the security exception. All 97 filed defects executable in an isolated retail SQL Server environment reproduced; 69 depended on cloud services or distributed components and were validated using path-specific tests plus production evidence. Ninety-four percent were latent, pre-existing faults rather than recent regressions. Two case studies show a per-execution vector-search memory leak and a restore-time metadata defect crossing service and storage-engine boundaries.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.39857</id>
+    <title>GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation</title>
+    <link href="https://arxiv.org/abs/2612.39857" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.39857" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-23T00:00:00Z</published>
+    <updated>2026-12-25T00:00:00Z</updated>
+    <author>
+      <name>Haji Gul</name>
+    </author>
+    <author>
+      <name>Debayan Banerjee</name>
+    </author>
+    <author>
+      <name>Ricardo Usbeck</name>
+    </author>
+    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
+    <summary type="text">Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate's relation, which dictates evidence modality, and its local topology, which disambiguates generic candidates. We present Graph-Aware Relation-Conditioned Multimodal Retrieval (GRAM), a training-free, parameter-free framework that injects these signals purely through score composition over frozen CLIP encoders. GRAM defines a modular design space in which retrieval can be enriched via Structural Context Verbalization (jointly encoding one-hop neighborhoods), arbitrated via Relation-Conditioned Cross-Modal Alignment (a query-relation affinity gate), and refined via Graph-Constrained Reranking (neighborhood consistency). A validation-selection protocol identifies the operative subset of these mechanisms for each graph. The design provably recovers static late fusion as a special case and degrades gracefully under missing modalities. On two benchmarks, the selected configuration improves NDCG@5 over the strongest baseline by up to 9.3% relative on MKG-RAG-Bench-G and 3.2% on a 310k-triplet FB15k-237-IMG evaluation, while exactly preserving text-only performance. Per-query analysis shows that GRAM uniquely recovers up to 3.2 times as many queries as it loses. With a frozen multimodal generator and identical prompts, Exact Match improves by up to 15.6% relative to fusion. On queries uniquely retrieved by GRAM, the generator achieves up to 87.9% Exact Match versus 1.7% for fusion, indicating that answer quality is driven by retrieval correctness, not generator variance.</summary>
+  </entry>
   <entry>
     <id>https://arxiv.org/abs/2612.39255</id>
     <title>From Static Compression to Query-Adaptive Representation for Efficient Visual Document Retrieval</title>
@@ -2496,116 +2598,5 @@
     </author>
     <category term="video-retrieval" label="Video &amp; Text-Video Retrieval" />
     <summary type="text">Temporal video benchmarks, such as moment retrieval, grounded question answering and event boundary detection, are read as measures of how well a model watches the video. We report three findings. First, much of their score is available without watching: returning the whole video, a window fitted on the training labels, a model that reads only the question, or evenly spaced boundaries score from the annotations alone, as blind baselines showed before video LLMs; yet in an LLM-assisted audit with rules fixed in advance, only three of the 47 papers behind today's comparison tables report one. On the median of nine grounding benchmarks such a content-free floor reaches 47% of the best same-split result when neither side uses the benchmark's training annotations and 66% when both may, and on Kinetics-GEBD nine evenly spaced boundaries per clip come within 0.008 F1 of the newest unsupervised method. Second, the evaluation protocol can decide whether a model clears the floor: on ActivityNet Captions three of the eight open video LLMs that pass our parse rule score below the whole-video guess, and changing only the prompt and parser moves one from 9.0 mIoU above it to 1.6 below. Third, in a pre-registered test with ten models (eight on the confirmatory benchmark), re-annotation reorders models on Charades-STA, where it shortened the windows of the sentences it kept, and answer length accounts for it, replicating a pilot. On ActivityNet Captions, the confirmatory benchmark, the shorter moments come from new, finer-grained questions instead; the primary pool reorders, but not once the reproduction check sets two models aside, and the length explanation is not supported. We recommend reporting floor-normalised mIoU with the protocol and label set, and release floorcheck, every model's per-query predictions and a reporting checklist.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.22995</id>
-    <title>RoSC: Robust Semantic Communication for Cross-Modal Retrieval</title>
-    <link href="https://arxiv.org/abs/2612.22995" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.22995" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-10-05T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Yiming Du</name>
-    </author>
-    <author>
-      <name>Jian Li</name>
-    </author>
-    <author>
-      <name>Ziyu Wang</name>
-    </author>
-    <author>
-      <name>Mustafa Ibrahim</name>
-    </author>
-    <author>
-      <name>Rui Ning</name>
-    </author>
-    <author>
-      <name>Daniel Takabi</name>
-    </author>
-    <author>
-      <name>Shuai Hao</name>
-    </author>
-    <author>
-      <name>Lusi Li</name>
-    </author>
-    <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
-    <summary type="text">Cross-modal retrieval over distorted wireless channels remains a key challenge in semantic communication (SemCom) systems. Although models such as CLIP achieve strong retrieval performance under clean conditions, their performance degrades substantially when channel noise disrupts cross-modal similarity relationships, particularly in low-SNR regimes. To address this issue, we propose Robust Semantic Communication (RoSC), a framework that improves the noise resilience of cross-modal retrieval without modifying pretrained encoders. Specifically, RoSC employs a lightweight shared residual adapter to refine semantic features before transmission, improving their adaptability to channel distortion while preserving cross-modal alignment. We further introduce a batch-level SNR-aware noise injection strategy during training, enabling the model to generalize across a wide range of SNR conditions without SNR-specific fine-tuning. RoSC is backbone-agnostic and can be readily integrated with different CLIP variants while keeping their pretrained encoders frozen. Extensive experiments show that RoSC learns robust and discriminative representations, consistently improving both image-to-text (I2T) and text-to-image (T2I) retrieval performance across diverse SNR conditions.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.19637</id>
-    <title>Identity Lives in the Task Outputs: Measuring Re-identification Risk in Multitask Face and Body Embeddings</title>
-    <link href="https://arxiv.org/abs/2612.19637" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.19637" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-12T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Ricardo Ornelas</name>
-    </author>
-    <author>
-      <name>Kianna Ng</name>
-    </author>
-    <author>
-      <name>Ross Greer</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">A single embedding that serves many face and body tasks suits settings such as driver monitoring, where one camera must read emotion, gaze, pose and action. Such an embedding is also biometric data. We measure how much identity a multitask face-and-body embedding carries, built on frozen CLIP and DINOv2 ViT-B backbones, using a learned attacker evaluated on unseen identities. Our main finding is that identity is carried by the task outputs themselves. Given only the 154 outputs of the emotion, age, gaze, pose and action heads, the attacker verifies CelebA identities with AUC 0.85-0.91, against 0.89-0.94 from the full 1024-D embedding, and random projections of the embedding to the same width leak slightly more. This is not specific to our models: the non-demographic outputs of two public multitask models, FaceXFormer for faces and Hulk for bodies, verify identities outside their training data at AUC 0.92. Hard decisions still leak: four class labels alone give AUC 0.69-0.76, and every hard-decision interface we tested falls outside our utility tolerance. This persistent leakage is consistent with what happens when we try to remove identity. Linear subspace removal (including iterative null-space projection), gradient-reversal adversaries and two nonlinear erasers either leave identity recoverable (CelebA AUC at least 0.86 wherever utility is kept) or break a task, and the nonlinear erasers met our gender and race targets in none of 18 runs. Cosine-similarity evaluation hides this: after linear identity removal on DINOv2, cosine AUC falls to 0.53-0.58 while the learned attacker still reaches 0.74-0.86. Privacy claims for shared human representations should be tested with learned attackers on disjoint identities.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.18571</id>
-    <title>Design Patent Prior-Art Retrieval Grounded in Examiner Citations</title>
-    <link href="https://arxiv.org/abs/2612.18571" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.18571" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-11T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Youjin Jung</name>
-    </author>
-    <author>
-      <name>Noah Lee</name>
-    </author>
-    <author>
-      <name>Hyun-seok Min</name>
-    </author>
-    <author>
-      <name>Sungchul Choi</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">In design patent practice, retrieving relevant prior art is critical yet labor-intensive, both for applicants assessing patentability before filing and for examiners searching for citable references. Existing retrieval paradigms are predominantly framed as re-identification (Re-ID), supervised by different views of the same patent and thus optimized for global visual similarity. Prior-art relevance, however, is a finer-grained relationship between distinct designs that share specific design features--one that global visual similarity alone cannot capture. To bridge this gap, we formally define the task of Design Patent Prior-Art Retrieval, which aims to rank prior patents by their likelihood of being cited as prior art in examiner assessments of patentability. To support this task, we introduce Rejected Design patent pairs in Office Action (ReD-OA), the first benchmark that pairs design patents using examiner citations in Office Actions issued by the United States Patent and Trademark Office (USPTO). Building on this benchmark, we evaluate a broad spectrum of retrieval approaches to characterize the difficulty of the task and establish strong reference points for future research. As the strongest approach, we design DALI (Design-Attribute Late Interaction), a training-free retriever that represents each design patent with token-level embeddings in both modalities: CLIP text-token embeddings of LLM-extracted design attributes and CLIP image-patch embeddings of its drawings. It scores candidates by fusing per-modality ColBERT-style MaxSim late interaction, enabling fine-grained, attribute-sensitive matching beyond global similarity. DALI ranks first in both the $§$102 and $§$103 rejection scenarios. Our analysis further shows that substantial headroom remains in examiner-citation prior-art retrieval, underscoring ReD-OA as a challenging and practically grounded benchmark.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.17895</id>
-    <title>Demographic-Preserving Face Obfuscation via Constrained Latent Editing</title>
-    <link href="https://arxiv.org/abs/2612.17895" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.17895" rel="related" type="application/pdf" title="PDF" />
-    <link href="https://github.com/UTA-SPLAB/DemoPreserve" rel="related" title="Code" />
-    <published>2026-12-11T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Seyyed Mohammad Sadegh Moosavi Khorzooghi</name>
-    </author>
-    <author>
-      <name>Shirin Nilizadeh</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Face obfuscation aims to reduce biometric re-identification risk while retaining utility for downstream use. Existing methods typically treat demographic attributes as soft utility goals rather than explicit constraints, allowing attributes such as race or gender to drift. We present Demographic-Preserving Face Obfuscation, a constrained latent-editing framework. After inverting a face into the latent space of a pretrained generator, we project candidate identity-changing edits into the nullspace of learned linear attribute directions. Strictly projected updates preserve specified linear latent scores; demographic prediction agreement in generated images is evaluated empirically. An optional vertical push is not nullspace-constrained and is reported separately. We evaluate a balanced RFW-derived development set and an identity-overlap-screened external BFW set using ArcFace, Face++, and Amazon Rekognition, and compare with DeepPrivacy2, CIAGAN, and unconstrained StyleGAN layer inheritance. A representative configuration selected on the development set transfers closely in paired race, gender, and joint preservation. C3 reduces repeated-release linkability across different photographs of the same identity on both datasets, and high rejection persists against a held-out linear verifier adapted over frozen ArcFace embeddings; neither test establishes anonymity. Baselines exhibit different privacy-preservation trade-offs. Stronger C3 editing can narrow subgroup obfuscation-success-rate (OSR) gaps while widening race- and joint-preservation disparities. Relative to recognizer-only TPR/TNR baselines, subgroup OSR orderings show mostly weak or negative rank agreement for Face++ and mixed agreement for ArcFace. These findings motivate reporting verification resistance, demographic stability, coverage, fairness, and residual linkability together.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.17664</id>
-    <title>Configuring Project-then-Quantize Embedding Compression: An Exact Distortion-Rate Law and Recall Prediction</title>
-    <link href="https://arxiv.org/abs/2612.17664" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.17664" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-10T00:00:00Z</published>
-    <updated>2026-12-15T00:00:00Z</updated>
-    <author>
-      <name>Mariano Tepper</name>
-    </author>
-    <author>
-      <name>Tommaso Teofili</name>
-    </author>
-    <author>
-      <name>Thomas Veasey</name>
-    </author>
-    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
-    <summary type="text">Embeddings for vector search are often compressed by projecting them onto a principal subspace, rotating, and quantizing each coordinate with a few bits. In deployments, the number of dimensions, the bits per dimension, the subspace, and the number of candidates to rerank are set by rules of thumb; in published evaluations, by sweeping configurations and measuring recall on each, which requires encoding the database once per configuration. We show that, averaged over a random rotation, the reconstruction error of every such encoder is exactly $2(1 - \barρ) + \barρ\,c$ for any data, where $\barρ$ is the average norm of the projected data and $c$ depends only on the codebook through its dimension and bitrate. For a principal subspace, the spectrum gives $\barρ$ up to a small remainder, so one eigendecomposition predicts the distortion of every configuration, with a median error of $0.3\%$ on sixteen embedding datasets and no fitted parameter, and orders the configurations by recall. For every bitrate and codebook, PCA minimizes the distortion among all subspaces up to a gap that is computable before quantizing ($0.3\%$ of the distortion in the median configuration). Finally, we step from distortion to retrieval: from the exact distribution of each candidate's score error, we derive a training-free recall estimator. Its estimates are within $0.6$ percentage points of the measured recall on average, in configurations with a recall of at least $80\%$. This accuracy makes it possible to find the smallest configuration, in code bits, that reaches a target recall from a small sample of queries and without quantizing the database.</summary>
   </entry>
 </feed>
