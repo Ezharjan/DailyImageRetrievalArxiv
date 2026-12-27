@@ -5,7 +5,7 @@
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/" rel="alternate" type="text/html" />
   <id>https://ezharjan.github.io/DailyImageRetrievalArxiv/</id>
-  <updated>2026-12-25T14:15:41Z</updated>
+  <updated>2026-12-27T14:48:50Z</updated>
   <author>
     <name>Image Retrieval arXiv Daily</name>
   </author>
@@ -1462,6 +1462,7 @@
     <title>WorldSeek-Embedding-Mini: 196 MB Multimodal Embeddings via Grid-Native Distillation</title>
     <link href="https://arxiv.org/abs/2612.28382" rel="alternate" type="text/html" />
     <link href="https://arxiv.org/pdf/2612.28382" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/WorldSeek-AI/WorldSeek-Embedding-Mini" rel="related" title="Code" />
     <published>2026-12-17T00:00:00Z</published>
     <updated>2026-12-18T00:00:00Z</updated>
     <author>
