@@ -5,11 +5,89 @@
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/" rel="alternate" type="text/html" />
   <id>https://ezharjan.github.io/DailyImageRetrievalArxiv/</id>
-  <updated>2026-12-29T15:24:15Z</updated>
+  <updated>2026-12-30T14:40:59Z</updated>
   <author>
     <name>Image Retrieval arXiv Daily</name>
   </author>
   <generator uri="https://github.com/Ezharjan/DailyImageRetrievalArxiv" version="2.0.0">daily_arxiv.py</generator>
+  <entry>
+    <id>https://arxiv.org/abs/2612.46634</id>
+    <title>Don't Care About Encoders: Encoder-Agnostic Class-Incremental Cross-Modal Retrieval</title>
+    <link href="https://arxiv.org/abs/2612.46634" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.46634" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <author>
+      <name>Andrei Radu</name>
+    </author>
+    <author>
+      <name>Niccolò Biondi</name>
+    </author>
+    <author>
+      <name>Ana Neacşu Nicolae</name>
+    </author>
+    <author>
+      <name>Nicu Sebe</name>
+    </author>
+    <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
+    <summary type="text">Real-world retrieval systems must continuously evolve to incorporate new semantic classes and upgraded backbone architectures while maintaining retrieval across modalities. However, existing class-incremental learning (CIL) methods often assume fixed encoder architectures, while backward-compatible training typically focuses on unimodal scenarios. To address this challenge, we propose \textit{Don't Care About Encoders} (DCAE), an encoder-agnostic framework designed for class-incremental cross-modal retrieval. DCAE uses lightweight residual adapters on top of frozen backbone encoders to map feature vectors into a shared normalized representation space. To promote geometric stability across modalities and encoder versions, we anchor representations to fixed class prototypes with simplex equiangular tight frame (ETF) geometry. Our method further encourages preservation of backbone relationships through a relational matching loss and mitigates catastrophic forgetting via supervised contrastive distillation and replay. Experimental results on audio-visual retrieval tasks demonstrate that DCAE outperforms the evaluated baselines in final retrieval accuracy, while compatibility matrices assess retrieval against old gallery embeddings without re-encoding the corresponding items.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.46574</id>
+    <title>RegICL: In-Context Robot Learning with Region-Level Retrieval</title>
+    <link href="https://arxiv.org/abs/2612.46574" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.46574" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <author>
+      <name>Ningwei Bai</name>
+    </author>
+    <author>
+      <name>Zonghao Yan</name>
+    </author>
+    <author>
+      <name>Jiarui Li</name>
+    </author>
+    <author>
+      <name>Liuhaichen Yang</name>
+    </author>
+    <author>
+      <name>Bojun Long</name>
+    </author>
+    <author>
+      <name>Hanbo Ma</name>
+    </author>
+    <author>
+      <name>Yi Dong</name>
+    </author>
+    <author>
+      <name>Zezhi Tang</name>
+    </author>
+    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
+    <summary type="text">In-context robot policies adapt to new tasks by conditioning on retrieved demonstrations, without parameter updates. Whole-image retrieval, however, does not indicate which object to manipulate or where it is. We present RegICL, which adds object bounding boxes to a retrieval-augmented vision-language-action policy in two ways: box-aware retrieval ranks demonstrations by image and box distance, and text boxes give the object locations in the policy input. We evaluate on held-out tasks in LIBERO and in position-randomised scenes with duplicate targets and similar distractors. With ground-truth boxes, RegICL raises success over an image-only baseline from 1.9% to 15.5% in scenes with seven or eight objects and from 10.0% to 24.3% in scenes with four. Text boxes bring most of this gain, and box-aware retrieval helps the policy contact the correct object first. RegICL outperforms fine-tuning only in the more cluttered scenes, and boxes do not improve success in fixed layouts.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.46216</id>
+    <title>Structure-Aware Retrieval of UML Sequence Diagrams via Family-Based Contrastive Fine-Tuning</title>
+    <link href="https://arxiv.org/abs/2612.46216" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.46216" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-30T00:00:00Z</updated>
+    <author>
+      <name>Chenyang Wang</name>
+    </author>
+    <author>
+      <name>Niyati Jawariya</name>
+    </author>
+    <author>
+      <name>Joseph Isaac</name>
+    </author>
+    <author>
+      <name>Sujoy Roychowdhury</name>
+    </author>
+    <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
+    <summary type="text">Structured diagrams such as UML sequence diagrams are a key medium for representing process logic in technical and telecom documentation, with diagram retrieval from large corpora a recurring industrial task. Modern multi-vector vision-language retrievers achieve strong performance on document benchmarks but exhibit a specific failure on sequence diagrams: they are dominated by node-label text and nearly blind to edge topology. We address this with StructSeqEmbed by a custom fine tuning of different embedding models. The method combines three components: (1) training families where anchor diagrams are paired with structurally perturbed variants under graph-edit-distance control, with hard-negative sampling to maintain informative contrast; (2) a three-term objective combining cross-modal alignment, intra-family contrastive loss, and a floor hinge preventing family collapse; and (3) two independent LoRA adapters on the language model and final vision blocks, with remaining weights frozen. On a PlantUML sequence-diagram benchmark with structural distractors, StructSeqEmbed makes marked improvement in MRR over publicly available variants of the same embedding, while retaining near-perfect performance on distractor-free retrieval.</summary>
+  </entry>
   <entry>
     <id>https://arxiv.org/abs/2612.45115</id>
     <title>The Complexity of Exact Quantization with Scaled Codebooks</title>
@@ -463,7 +541,7 @@
       <name>David Tembo</name>
     </author>
     <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">Road agencies in the so-called Global South typically find potholes by driving and looking. In Zambia, the national road agency surveys about 67,671 km with two instrumented vehicles whose images are analysed after each survey, while the capital's council records weekly inspections on paper. This paper presents a low-cost alternative in which footage from a consumer dashcam is turned into a geolocated pothole inventory on a commodity computer and published on a web map. Requirements were derived from interviews with the two authorities responsible for the roads of Lusaka. The artificial intelligence contributions are threefold: recovery of the vehicle's position from the text burned into dashcam video, using optical character recognition, an error-correcting parser and consistency filters; association of repeated detections into unique potholes; and an evaluation of how publicly available pothole detectors transfer to Zambian roads. Against 294 hand-transcribed overlays, the parser recovered 94 to 98% of speeds, coordinates, dates and times, against 47 to 96% for raw optical character recognition. On 1,124 adjudicated test frames, released openly, the best public detector reached a mean average precision of 0.024 (intersection over union 0.5); models fine-tuned on public road-damage images reached 0.013 to 0.015, and 0.021 to 0.025 with 596 local frames added. On seven annotated stretches, merging detections within 15 m of the vehicle's position joined neighbouring potholes: even perfect detection would have reported 64 potholes for 191. The pipeline processed footage about 1.4 times faster than real time.</summary>
+    <summary type="text">Road agencies in low-income countries typically find potholes by driving and looking. This paper contributes an artificial intelligence pipeline that turns footage from a consumer dashcam into a geolocated pothole inventory, and applies it to the engineering problem of road maintenance in Zambia, with requirements drawn from interviews with two road authorities. The contributions to artificial intelligence are: recovery of the vehicle's position from text burned into the video; calibration of the camera from its own footage, so that potholes are positioned and repeated sightings merged; and an evaluation, with an openly released test set, of how object detectors transfer to Zambian roads. On 294 hand-transcribed overlays, 94 to 98% of fields were read correctly. On 1,124 test frames, the best published pothole detector reached a mean average precision of 0.024, a general text-prompted detector 0.046, and a detection transformer fine-tuned on public and 596 local images 0.057; none is accurate enough for unsupervised use. Merging by vehicle position within 15 m counted 64 potholes for 191; positioning potholes from their boxes counted 206. In the application, 161.81 hours of footage were processed on one laptop, faster than real time. An author judged 900 random detections from the published map: 23% showed road damage. A filter trained on such judgements hid 85% of the clearly false detections and 1% of those showing damage. Low-cost hardware is therefore sufficient for processing and publication, whereas detection still requires local labels and human checking.</summary>
   </entry>
   <entry>
     <id>https://arxiv.org/abs/2612.43585</id>
@@ -2598,53 +2676,5 @@
     <category term="instance-landmark-retrieval" label="Instance-Level &amp; Landmark Retrieval" />
     <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
     <summary type="text">Finding other photographs of the same building or place in a historical archives supports metadata enrichment and search. This is usually treated as instance-level image retrieval and solved with a single model which generates an image embedding trained to match the same place across viewpoints. However, it remains unclear how well such approaches perform on historical photo collections. We hypothesise that deep neural networks trained on related tasks have learned complementary features for this retrieval task. In this paper, we therefore investigate models for visual place recognition, geolocation and general image representation and propose two methods of fusing these models to combine their strengths: reciprocal rank fusion and distillation. We also suggest a fine-tuning approach that uses synthetically aged images for domain adaptation. The experimental results show that instance-retrieval models indeed perform significantly worse on four historical photo archives (mean average precision, mAP, below 0.70) compared to contemporary image retrieval benchmarks (mAP 0.85 to 0.92 on rOxford5k and rParis6k). The combination of complementary models using reciprocal rank fusion performs best and improves over the strongest single model on all four benchmarks by 1.6 to 2.7 mAP points, significantly on two of them. These results give first insights into the complementary strengths of different model types for instance-level place retrieval in historical photo archives.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.23892</id>
-    <title>SmallVoro: Allocating Angular Detail in Power Foam</title>
-    <link href="https://arxiv.org/abs/2612.23892" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.23892" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Tianyu Xiong</name>
-    </author>
-    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
-    <summary type="text">In the Power Foam models we study, a surface cell stores directional color at eight detail sites. Even when nearby sites see almost constant color, a fixed-width dictionary representation stores direction and color indices for every lobe. SmallVoro allocates angular resolution once per cell according to the visible error from reducing its support. Each site keeps its own response around a shared parent color, and a one-lobe site needs no direction index. A tile rasterizer reads the packed labels, evaluates site colors and blends them at the surface hit. On 11 trained Power Foam scenes, the standalone models are 20.05-21.94 times smaller than the original checkpoints at a mean held-out PSNR cost of 0.31 dB. With fixed geometry and a common 5% file-size cap, SmallVoro gains 3.33 dB over eight-lobe product quantization and 0.66 dB over a uniform two-lobe quantizer. When each SmallVoro file must fit within its two-lobe counterpart's actual bytes, it gains 0.32 dB on average. Median savings are 10.0% in live tensors and 1.6% in resident process memory. A separate comparison matches eight-lobe quantization to SmallVoro within 0.1 dB on both validation and test views for four scenes. On those four, eight-lobe quantization uses 1.65-2.00 times the live model memory and 1.09-1.19 times the resident process memory. Across all scenes, median rendering throughput reaches 93% of the original Power Foam viewer.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.23820</id>
-    <title>Rotation-Aware UAV Thermal Geo-localization with Uncertainty-Guided Heading Search</title>
-    <link href="https://arxiv.org/abs/2612.23820" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.23820" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Jiuhong Xiao</name>
-    </author>
-    <author>
-      <name>Ning Zhang</name>
-    </author>
-    <author>
-      <name>Adrian Bojko</name>
-    </author>
-    <author>
-      <name>Giuseppe Loianno</name>
-    </author>
-    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">Thermal geo-localization enables Unmanned Aerial Vehicles (UAVs) to navigate without a Global Navigation Satellite System (GNSS) during daytime and nighttime. Matching thermal images to a satellite crop requires heading pre-alignment and failure detection. We present RotSTHN, a rotation-aware deep homography estimator whose architecture tolerates heading errors on low-contrast, textureless terrain far beyond those covered by existing methods. We further introduce Rotation-Aware Test-Time Augmentation (RotTTA), which extends this tolerance to arbitrary headings: we define multiple candidate headings, rotate the satellite crop to each of them, keep the least uncertain match, and calibrate the rejection threshold in a data-driven manner. For failure detection, the same uncertainty rejects unreliable matches, and a $χ^2$ test against a Kalman filter's prediction removes the remaining outliers. In replays of nine recorded flights with two different thermal cameras, during the day and at night, accepted matches have a mean error of $5.7$-$27.4$m. When heading errors up to $\pm180^\circ$ and odometry drift up to $3\%$ are injected on four of them, and each estimate determines where the next match searches, the system localizes reliably without losing track. Under these challenging conditions, it achieves a $51$--$93\%$ lower mean error than the state-of-the-art solution at $\pm180^\circ$.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.23813</id>
-    <title>When HardNegatives Give Away the Answer in Cross-Modal Retrieval</title>
-    <link href="https://arxiv.org/abs/2612.23813" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.23813" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Menghao Fang</name>
-    </author>
-    <category term="cross-modal-retrieval" label="Image-Text &amp; Cross-Modal Retrieval" />
-    <summary type="text">Selecting distractors that resemble the correct image can make the answer predictable from the candidate set alone. We reconstruct EVD-Bench Hard-10 from its published sampling rule. Choosing the image most similar on average to the other nine achieves 85% accuracy, against 10% by chance. We define gallery leakage as the advantage of the optimal gallery-only predictor over random guessing. We prove that this advantage vanishes if and only if the target distribution is uniform within every gallery of positive probability. Holding the gallery fixed and rotating each image into the target role with its own genuine query enforces this condition. In eight-way retrieval across three electroencephalography (EEG) cohorts, adding gallery centrality to the retrieval score improves accuracy with anchored targets but reduces it under uniform rotation. To retain hard negatives, we introduce Coverage-maximin. It weights galleries to equalize target frequencies across the image pool and guarantee minimum exposure to designated neighbors in multiple visual spaces. Across two text-to-image datasets and one speech-to-image dataset, it covers 100% of the designated hard negatives in both four- and eight-way retrieval. At matched candidate similarity and identical query and scoring budgets, it reduces the root mean squared error in estimating full-protocol Top-1 accuracy by 0.428-0.672 percentage points relative to multi-space Symmetric-Hard. We recommend reporting both gallery-only accuracy and the gain attributable to correctly paired queries.</summary>
   </entry>
 </feed>
