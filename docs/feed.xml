@@ -5,11 +5,256 @@
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/feed.xml" rel="self" type="application/atom+xml" />
   <link href="https://ezharjan.github.io/DailyImageRetrievalArxiv/" rel="alternate" type="text/html" />
   <id>https://ezharjan.github.io/DailyImageRetrievalArxiv/</id>
-  <updated>2026-12-30T14:40:59Z</updated>
+  <updated>2026-12-31T14:52:24Z</updated>
   <author>
     <name>Image Retrieval arXiv Daily</name>
   </author>
   <generator uri="https://github.com/Ezharjan/DailyImageRetrievalArxiv" version="2.0.0">daily_arxiv.py</generator>
+  <entry>
+    <id>https://arxiv.org/abs/2612.48975</id>
+    <title>Uncertainty-Guided Geo-Evidence Agentic Reranking for Ground-to-Satellite Geo-Localization with Limited Field of View</title>
+    <link href="https://arxiv.org/abs/2612.48975" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.48975" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Hongyang Zhang</name>
+    </author>
+    <author>
+      <name>Hongrui Yin</name>
+    </author>
+    <author>
+      <name>Maonan Wang</name>
+    </author>
+    <author>
+      <name>Ziyi Wang</name>
+    </author>
+    <author>
+      <name>Man On Pun</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Limited field-of-view (FoV) cross-view geo-localization (CVGL) matches partial ground-view observations with satellite imagery. Existing representation learning methods may lose robustness as FoV decreases. The ground-truth match often remains among the top k candidates, but distinguishing it from visually similar distractors under incomplete evidence remains challenging. We propose Geo-Evidence Agentic Reranking (GEAR), a training-free framework combining visual retrieval with agentic reranking. GEAR integrates visual perception and geo-contextual evidence from VLMs into a unified belief and quantifies epistemic uncertainty from insufficient or conflicting evidence and aleatoric uncertainty from ranking ambiguity. These signals determine routing: Easy-Stable queries are reranked via belief decision, while High-Uncertainty cases are processed by evidence-guided agentic reranking, which verifies challengers and makes self-reflective decisions, refining results only with stronger support. Experiments on University-1652, CVUSA, and CVACT demonstrate that GEAR achieves superior performance and consistent gains under diverse FoV settings, offering a new research perspective for robust limited-FoV CVGL.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.48898</id>
+    <title>PAMPA: Photos And Multilingual Polygon Annotations</title>
+    <link href="https://arxiv.org/abs/2612.48898" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.48898" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/NoeFlandre/PAMPA" rel="related" title="Code" />
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Noé Y. Flandre</name>
+    </author>
+    <author>
+      <name>Ananthu Aniraj</name>
+    </author>
+    <author>
+      <name>Roberto Interdonato</name>
+    </author>
+    <author>
+      <name>Hugo Riffaud de Turckheim</name>
+    </author>
+    <author>
+      <name>Sara Beery</name>
+    </author>
+    <author>
+      <name>Sylvain Lobry</name>
+    </author>
+    <author>
+      <name>Diego Marcos</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Vision-language models (VLMs) are gaining traction across many computer vision applications, including remote sensing (RS). However, most existing geocoded text datasets used for RS-VLMs stem from either captions of very high resolution imagery or land cover maps, limiting their vocabulary and geographic coverage. We introduce PAMPA, an open, multilingual release of 118M geolocated texts describing the Earth's surface. Its first component is a corpus of 99.9M sentences in 88 languages tied to 2.60M OpenStreetMap polygons, drawn from websites, Wikipedia and Wikivoyage articles along with mappers' descriptions. All sentences carry two land-use relevance labels from two small language models, chosen on a human-annotated benchmark, together with an English translation when not already in English and an embedding when the sentence is relevant for land use. Its second component describes 8.9M geotagged photos from eight online platforms through 17.8M captions from two vision-language models, along with their embeddings. On a spatially held-out set, text predicts EUNIS habitats and ESA WorldCover classes better than baselines that ignore the text in most settings considered. We also find that sentences labeled as relevant for land use carry more signal than others while translating text barely impacts performance. PAMPA is designed as a training dataset for geospatial VLMs with a broader open vocabulary and geographic coverage than existing datasets.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.48794</id>
+    <title>Rethinking Visual Document Retrieval with Agentic Search using Learned Sparse Representations</title>
+    <link href="https://arxiv.org/abs/2612.48794" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.48794" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Tz-Huan Hsu</name>
+    </author>
+    <author>
+      <name>Jimmy Lin</name>
+    </author>
+    <category term="visual-document-retrieval-rag" label="Visual Document Retrieval &amp; Multimodal RAG" />
+    <summary type="text">Visual document retrieval is dominated by dense retrievers that map textual queries and page images into a shared embedding space for semantic matching. While learned sparse retrievers may offer greater search efficiency and require less storage than their dense counterparts, a substantial gap in one-shot retrieval effectiveness remains. Motivated by prior findings that more capable agents can narrow the effectiveness gap between lexical and dense retrieval in textual agentic search, we ask: Is learned sparse retrieval with inverted indexes sufficient for agentic search over visual documents? We extend Piika, a BM25-based search agent for text, to retrieve page images from an inverted index of learned sparse representations and to crop them for fine-grained inspection. We show that Piika with GPT-6.1-Terra and V-SPLADE-Efficient is competitive with strong one-shot dense baselines on ViDoRe v1 and surpasses them on the more challenging ViDoRe v2 and out-of-distribution query sets. Piika achieves its largest gains over one-shot V-SPLADE-Efficient on sets containing non-English queries, where the effectiveness gap between sparse and dense retrieval is widest. Overall, our results suggest that learned sparse retrieval with inverted indexes is sufficient for effective agentic search over visual documents.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.48404</id>
+    <title>From Pretrained LLMs to Industrial Generative Retrieval: Adaptation, Personalization, and Efficiency</title>
+    <link href="https://arxiv.org/abs/2612.48404" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.48404" rel="related" type="application/pdf" title="PDF" />
+    <link href="https://github.com/Greek-Guardian/KADllm" rel="related" title="Code" />
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Zida Liang</name>
+    </author>
+    <author>
+      <name>Shuhang Chen</name>
+    </author>
+    <author>
+      <name>Wencai Ye</name>
+    </author>
+    <author>
+      <name>Chaoyi Wang</name>
+    </author>
+    <author>
+      <name>Wenbin Luo</name>
+    </author>
+    <author>
+      <name>Wenjin Wu</name>
+    </author>
+    <author>
+      <name>Peng Jiang</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Pretrained large language models (LLMs) offer new opportunities for industrial generative retrieval by generating semantic identifiers (SIDs) directly from user context. However, adapting them to production systems presents three challenges: acquiring domain knowledge and recommendation capabilities while preserving general-purpose abilities, effectively leveraging long textual user profiles under limited input budgets, and supporting high-throughput candidate generation. To address these challenges, we propose KAD, a unified LLM-based framework for industrial generative retrieval. First, WideTuning expands pretrained feed-forward networks with trainable channels to provide additional adaptation capacity. Combined with multi-task continued pretraining and retrieval supervised fine-tuning, it supports SID grounding, domain knowledge acquisition, and personalized retrieval while aiming to limit degradation of pretrained capabilities. Second, we compress long global user profiles into a small set of soft tokens and introduce InterGate, a lightweight interaction-driven gating mechanism that dynamically weights each soft token through intermediate-layer residual fusion. Third, GRBeam enables efficient wide-beam SID generation for hybrid-attention LLMs by exploiting stateless suffix replay to reduce decoding-state memory overhead. An online A/B test on Kuaishou shows that KAD increases revenue by 2.23% in e-commerce advertising scenarios. KAD is now deployed across these scenarios on the Kuaishou App, serving over 400 million users daily. Project page: https://github.com/Greek-Guardian/KADllm.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.48060</id>
+    <title>S$^2$VPR: A Universal Framework for UAV Visual Place Recognition through Single to Sequence Inference</title>
+    <link href="https://arxiv.org/abs/2612.48060" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.48060" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Yongzhao Sun</name>
+    </author>
+    <author>
+      <name>Mengfan He</name>
+    </author>
+    <author>
+      <name>Xingyu Shao</name>
+    </author>
+    <author>
+      <name>Minglei Li</name>
+    </author>
+    <author>
+      <name>Chunyu Li</name>
+    </author>
+    <author>
+      <name>Ziyang Meng</name>
+    </author>
+    <author>
+      <name>Kejun Shang</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">UAV visual place recognition (VPR) supports GNSS denied navigation by matching an aerial query image to a georeferenced map, but changes in viewpoint, appearance, and especially scale often make a single full-image match ambiguous. We address these limitations with S$^2$VPR, a backbone-agnostic inference framework for UAV VPR that requires no additional training. Instead of representing the full query with a single descriptor, S$^2$VPR converts it into a pseudo sequence of overlapping crops and uses a frozen VPR backbone to extract a descriptor from each crop and map image. Similarities between crop and map descriptors provide measurement likelihoods, while the known displacements between crop centers define deterministic ground plane motion for Monte Carlo localization over the full map. Across eleven general VPR backbones, S$^2$VPR improves mean R@1 by 20.58 and 10.41 percentage points on MHFlight and AnyVisLoc, respectively. With only one map scale per dataset, it exceeds multiscale map single image retrieval by 11.37 and 6.26 points while reducing the respective map stores by 92.86% and 70.65%. These results establish S$^2$VPR as a general framework for aerial VPR across diverse backbones and map configurations.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.47977</id>
+    <title>From Events to Places: Learning to Localize with Events in RGB Maps</title>
+    <link href="https://arxiv.org/abs/2612.47977" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.47977" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Xingyu Shao</name>
+    </author>
+    <author>
+      <name>Mengfan He</name>
+    </author>
+    <author>
+      <name>Chao Chen</name>
+    </author>
+    <author>
+      <name>Liangzheng Sun</name>
+    </author>
+    <author>
+      <name>Yongzhao Sun</name>
+    </author>
+    <author>
+      <name>Ziyang Meng</name>
+    </author>
+    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
+    <summary type="text">Visual place recognition (VPR) relocalizes robots in previously mapped environments. Event cameras capture brightness changes under low light and rapid motion, when conventional images can lose scene detail. Searching visible-light RGB maps with events requires preserving shared structures that distinguish places. We introduce the first shared-template aggregation method driven by place-supervised patch matching for cross-modal place recognition. Place labels train local features to favor cross-modal matches that distinguish locations. These features guide shared templates to select and pool content independently in each modality, allowing event queries to search a precomputed RGB map. We further propose a local reranker that uses event-RGB correspondences to distinguish candidates with similar aggregated content. We also establish a benchmark spanning twelve query conditions on Brisbane, ViViD++, and NSAVP, with a held-out-route evaluation. With reranking, our system improves Recall@1 (R@1) by 13.64 percentage points on Brisbane and 17.01 on NSAVP over adapted SelaVPR++, and by 32.01 on ViViD++ over adapted Pair-VPR.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.47925</id>
+    <title>EgoHID: Video-based Human Identification from an Egocentric Perspective</title>
+    <link href="https://arxiv.org/abs/2612.47925" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.47925" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Shiwen Cao</name>
+    </author>
+    <author>
+      <name>Chuanfu Shen</name>
+    </author>
+    <author>
+      <name>Zirui Zhou</name>
+    </author>
+    <author>
+      <name>Lingfei Li</name>
+    </author>
+    <author>
+      <name>Manuel J. Marín-Jiménez</name>
+    </author>
+    <author>
+      <name>Shiqi Yu</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Embodied robots extend human identification from fixed cameras to locating and identifying a target user online in crowds. Perceiving crowds from a moving egocentric view brings three challenges: invisible faces, clothing changes, and frequent occlusions. Image-based person search locates and identifies targets in scenes, but relies on single-frame appearance and fails under these challenges. Video-based methods accumulate clothes-invariant shape and motion cues across frames, yet existing video ReID and gait methods only match pre-cropped clips without multi-person localization, as prior datasets provide only pre-cropped clips and leave how upstream tracking affects downstream identification unexplored. We thus study video-based human identification from an egocentric perspective and collect the Egocentric Human Identification Dataset (EgoHID) with a quadruped robot, comprising 13.4 hours of uncropped multi-person videos from 202 participants (averaging 4.2 outfits each) and 4.9 million masks annotating trajectories and cross-video identities. To benchmark this task, we build an open-source platform, OpenHID, supporting both image-based and video-based paradigms. In cascaded tracking and identification, upstream trackers rely only on short-term cues and often switch trajectories, corrupting downstream identification; we therefore move to collaborative tracking and identification and propose UniFind, where short-term tracking and long-term identification mutually assist each other. Moreover, UniFind encodes whole frames via Foveal Patch, assigning finer patches to people and coarser ones to the background to enrich small person regions. Extensive evaluations on EgoHID validate UniFind and show the benefits of video-based modeling and collaborative tracking and identification. Code and data will be released.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.47578</id>
+    <title>Controlled Historical Identity Reasoning for RGB-Infrared Multi-Object Tracking</title>
+    <link href="https://arxiv.org/abs/2612.47578" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.47578" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-30T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Bingyang Wang</name>
+    </author>
+    <author>
+      <name>Jiazuo Yu</name>
+    </author>
+    <author>
+      <name>Lihe Zhang</name>
+    </author>
+    <author>
+      <name>Huchuan Lu</name>
+    </author>
+    <author>
+      <name>You He</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Recent RGB-infrared multi-object tracking (RGB-IR MOT) methods have improved identity association through cross-modal appearance modeling. However, the ability of historical appearance to distinguish identities does not by itself justify revising an association, and informative evidence may become inaccessible when its motion track retires. History can therefore disrupt well-supported matches while failing to reconnect identities after interruptions. We propose CHIR-MOT, a controlled historical identity reasoning framework that regulates where historical evidence intervenes, whether its proposed changes are accepted, and how long identity evidence remains accessible. Historical appearance is organized to support identity continuation across successive motion tracks, separating the persistence of identity evidence from the lifetime of its motion carrier. Trajectory-conditioned discrimination resolves competing identity continuations while preserving reliable base matches, and cross-branch support determines whether a historical proposal may revise the base assignment; unsupported coupled changes are jointly restored. After track retirement, identity information remains stored in multimodal, quality-aware appearance prototypes; when a target reappears, multi-prototype retrieval and pre-output identity confirmation reconnect the newly initialized track with its historical identity. Across VT-MOT and UniRTL with two detection sources, CHIR-MOT reuses the detection results and ReID weights of the corresponding SOTA method, further improving HOTA by 1.781-3.153 points and IDF1 by 2.494-5.837 points. An efficient implementation combines conflict-driven routing, historical computation reuse, and vectorized execution, achieving 2.43 times the tracking-pipeline throughput of the standard implementation while maintaining nearly unchanged tracking accuracy. Code will be released upon acceptance.</summary>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2612.47441</id>
+    <title>AnyReID: Unlock Powerful Representations with Foundation Model Adaptation for Generalizable Re-Identification on Unseen Categories</title>
+    <link href="https://arxiv.org/abs/2612.47441" rel="alternate" type="text/html" />
+    <link href="https://arxiv.org/pdf/2612.47441" rel="related" type="application/pdf" title="PDF" />
+    <published>2026-12-29T00:00:00Z</published>
+    <updated>2026-12-31T00:00:00Z</updated>
+    <author>
+      <name>Dmytro Klepachevskyi</name>
+    </author>
+    <author>
+      <name>Markiian Leshchyshyn</name>
+    </author>
+    <author>
+      <name>Alexander Wong</name>
+    </author>
+    <author>
+      <name>Ashkan Ebadi</name>
+    </author>
+    <author>
+      <name>Sirisha Rambhatla</name>
+    </author>
+    <author>
+      <name>Yuhao Chen</name>
+    </author>
+    <category term="re-identification" label="Person &amp; Object Re-Identification" />
+    <summary type="text">Object re-identification (ReID) aims to retrieve images of the same instance across changes in viewpoint, illumination, background, and acquisition conditions. Most existing ReID pipelines are specialized to a narrow domain, such as persons, pets, or products, and therefore do not directly answer a more general question: can one model re-identify arbitrary object instances from categories that were never seen during training? We study this problem as generalizable object ReID, or Re-identify Anything. To evaluate it, we build a benchmark of nine datasets spanning everyday objects, pet faces, e-commerce products, and wildlife. Four object datasets - CUTE, PetFace, ShopID10K and WildlifeReID-10k - are split by category into training, validation and test sets, and two further galleries, GZGC and LeopardID2022, are held out entirely for testing to probe out-of-distribution generalization. Training, validation and testing are separated to prevent leakage, the splits share no category, identity or image, and the two wildlife galleries are never used for training, validation or tuning. Retrieval is category-agnostic, every query ranks the entire test split with no category label given at inference. Under this protocol we compare frozen foundation-model descriptors with metric-learning adaptation and retrieval-time reranking. Our strongest system adapts a frozen DINOv3-L with LoRA and Circle Loss on the seen training categories and applies Recursive Reciprocal-Expansion reranking at test time, with every hyperparameter selected on the class-disjoint validation split. Across the nine test sets it improves the overall result from 36.8 mAP / 66.8 Top-1 for the same backbone frozen, and 37.2 mAP for the best frozen model of any scale, to 44.6 mAP / 73.6 Top-1, demonstrating that broad object ReID benefits from both foundation-model representations and explicit instance-level metric transfer.</summary>
+  </entry>
   <entry>
     <id>https://arxiv.org/abs/2612.46634</id>
     <title>Don't Care About Encoders: Encoder-Agnostic Class-Incremental Cross-Modal Retrieval</title>
@@ -140,6 +385,9 @@
     </author>
     <author>
       <name>Haichuan Wei</name>
+    </author>
+    <author>
+      <name>Yi He</name>
     </author>
     <author>
       <name>Gao Wu</name>
@@ -2441,240 +2689,5 @@
     </author>
     <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
     <summary type="text">Most brain foundation models are specific to a single recording modality or species. Here we introduce NeuroPlato, a model that maps between visual stimuli and neural recordings by aligning them in a shared representation space. Our training and evaluation corpus comprises 4.4 million human and macaque trials. We jointly pretrain the neural backbone from scratch on electroencephalography, magnetoencephalography, functional magnetic resonance imaging, multi-unit activity and local field potentials. With repetition-averaged embeddings, top-1 image retrieval accuracy among 200 candidates reaches 96.3% on THINGS-EEG2 and 81.2% on THINGS-MEG. Under a common linear read-out protocol, NeuroPlato achieves the highest encoding scores among the models tested on six benchmarks. Both decoding and encoding improve as the training corpus grows. NeuroPlato also predicts neuronal responses in each of two held-out macaques from human recordings, electrode descriptors and unlabelled target responses without fitting a read-out to the target animal. An earlier version adapted to mice improves image and video decoding across five datasets, including our chronic Neuropixels recordings. Object representations align across humans and macaques. Dimensions preferentially represented in higher macaque visual areas tend to peak later in human electroencephalography and magnetoencephalography.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.24726</id>
-    <title>Unlocking the Embedding Potential of MLLMs through Causal Reasoning</title>
-    <link href="https://arxiv.org/abs/2612.24726" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.24726" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Hang Cheng</name>
-    </author>
-    <author>
-      <name>Xinmeng Zuo</name>
-    </author>
-    <author>
-      <name>Mingzhou Jiang</name>
-    </author>
-    <author>
-      <name>Zhongjiang He</name>
-    </author>
-    <author>
-      <name>Tieliang Gong</name>
-    </author>
-    <author>
-      <name>Long Zeng</name>
-    </author>
-    <author>
-      <name>Jiang Liu</name>
-    </author>
-    <author>
-      <name>Hao Sun</name>
-    </author>
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <summary type="text">Reasoning-enhanced multimodal embedding introduces chain-of-thought (CoT) into multimodal encoding to improve embedding quality. However, the semantic plausibility of a reasoning step does not guarantee incremental discriminative utility, leaving critical deductions difficult to distinguish from redundant elaboration without intervention. Moreover, trajectory-level supervision reinforces these steps collectively, leaving reasoning selection and token-level updates weakly aligned with representation utility. We propose Causal-R1, a causal-intervention-guided framework that connects CoT refinement with fine-grained credit assignment. First, step-level attention masking measures changes in positive alignment to guide the pruning of low-utility reasoning. Constrained local rewriting and full-chain re-encoding construct concise supervision with controlled utility loss. Second, we perturb the final embedding and backtrace the positive-alignment signal to estimate token-level sensitivity. These dependence-based attribution scores redistribute sequence-level advantages, preserving the optimization direction provided by retrieval rewards while adjusting update strength according to token importance. Experiments on MMEB-V2 and MRMR show improved representation quality with shorter reasoning and lower inference latency.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.24657</id>
-    <title>CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search</title>
-    <link href="https://arxiv.org/abs/2612.24657" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.24657" rel="related" type="application/pdf" title="PDF" />
-    <link href="https://github.com/KejingLu-810/CoSearch" rel="related" title="Code" />
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Kejing Lu</name>
-    </author>
-    <author>
-      <name>Zhenpeng Pan</name>
-    </author>
-    <author>
-      <name>Yoshiharu Ishikawa</name>
-    </author>
-    <author>
-      <name>Chuan Xiao</name>
-    </author>
-    <author>
-      <name>Ye Yuan</name>
-    </author>
-    <author>
-      <name>Jianbin Qin</name>
-    </author>
-    <category term="hashing-efficient-retrieval" label="Hashing &amp; Efficient Retrieval" />
-    <summary type="text">SSD-based graph search uses compact in-memory codes to select vector records for retrieval, but longer codes improve routing at the cost of collection-wide memory. We present CoSearch, which combines estimates from point codes in memory and edge codes stored with parent SSD records. CoSearch builds on CoEst, a unified unbiased inner-product estimator with variance and probability bounds that guide codebook design and fusion. As edge information arrives from multiple parents, CoSearch incrementally refines candidate priorities before issuing SSD reads. Independently adjustable point and edge budgets let SSD information compensate for short or absent point codes. With no point codes, CoSearch achieves about twice the geometric-mean QPS of PipeANN at 95% recall for top-100 search while using 60-88% less peak search memory. At matched standard point-code budgets, it performs 15-74% fewer random I/Os than PipeANN.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.24630</id>
-    <title>Agentic visual retrieval-augmented generation for evidence-grounded land-use characterization</title>
-    <link href="https://arxiv.org/abs/2612.24630" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.24630" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Evania Cheng</name>
-    </author>
-    <author>
-      <name>Daniela Ushizima</name>
-    </author>
-    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
-    <category term="visual-document-retrieval-rag" label="Visual Document Retrieval &amp; Multimodal RAG" />
-    <summary type="text">Vision language models (VLMs) perform well at interpreting satellite and remote sensing imagery for tasks such as land use classification, infrastructure identification, and environmental monitoring. However, they remain prone to plausible but unsupported claims. Such hallucinations are especially problematic in geospatial analysis, where unsupported interpretations can affect environmental monitoring, urban planning, disaster response, and resource management. Visual Retrieval Augmented Generation (Visual RAG) improves grounding by retrieving relevant reference images, but retrieval is typically performed once, with no check of whether the retrieved evidence actually supports the generated claims. To address this limitation, we propose Agentic Visual RAG, a software framework that retrieves similar reference images, conditions a VLM's geospatial interpretation on the class labels of those neighbors, and verifies the remaining claims against the query image and the retrieved evidence in an iterative verify and revise loop. The loop identifies insufficient or contradictory statements and gathers additional evidence when uncertainty remains. This workflow mirrors how geospatial analysts compare reference imagery, weigh alternative interpretations, and revise conclusions as new evidence becomes available. We evaluate the framework on the UC Merced Land Use Dataset with four vision language backbones (LLaVA-v1.6-Mistral-7B, Qwen3-VL-2B, Qwen3-VL-8B, Qwen3-VL-8B-Thinking), comparing it with direct VLM inference and an agentic ablation without image retrieval in terms of task accuracy, hallucination ratio, and retrieval effectiveness. This work contributes to reliable, transparent, and evidence grounded AI systems for geospatial characterization and broader scientific image analysis.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.24609</id>
-    <title>Composed Image Retrieval for Cultural Heritage Collections through Query Reformulation with Generative Multimodal Large Language Models</title>
-    <link href="https://arxiv.org/abs/2612.24609" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.24609" rel="related" type="application/pdf" title="PDF" />
-    <link href="https://github.com/StevenXuf/MLLMBasedCIR4GLAM" rel="related" title="Code" />
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Fan Xu</name>
-    </author>
-    <author>
-      <name>Yahanaa Mathansingh</name>
-    </author>
-    <author>
-      <name>Luis A. Leiva</name>
-    </author>
-    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
-    <category term="composed-image-retrieval" label="Composed &amp; Interactive Image Retrieval" />
-    <category term="multimodal-embeddings" label="Multimodal Embeddings &amp; Universal Retrieval" />
-    <summary type="text">Composed Image Retrieval (CIR) aims to retrieve target images from an image gallery by combining a reference image with a textual modifier describing desired semantic changes. While recent CIR approaches operate primarily in a shared multimodal embedding space to perform CIR tasks, this paper empirically investigates a generative single-modality formulation for cultural heritage collections. Using a CIR benchmark designed for Galleries, Libraries, Archives, and Museums (GLAM) collections, we evaluate the effectiveness of our pipeline that converts reference images and textual modifiers into unified natural language descriptions via generative Multimodal Large Language Models (MLLMs). The generated descriptions are subsequently encoded by state-of-the-art retrieval models, such as OpenCLIP, to perform image retrieval against images in the collection. In addition, we examine the role of structured collection metadata in improving retrieval performance. In particular, we incorporate auxiliary metadata fields, including hierarchical annotations of materials and object types, as complementary information to the MLLM generation process. Experimental results demonstrate that incorporating these metadata improves retrieval performance comparing with those of not using metadata and that translating the metadata into English also increases performance in general. Our findings highlight the importance of metadata and hierarchical abstraction for multimodal retrieval in digital heritage collections and demonstrate the potential of generative CIR pipelines to support more feature-rich, researcher-directed exploration of GLAM collections. To facilitate reproducibility and future research, we release our code at https://github.com/StevenXuf/MLLMBasedCIR4GLAM.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.24413</id>
-    <title>SSP-DINO-Net: Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network for UAV-to-Satellite Cross-View Geo-Localization</title>
-    <link href="https://arxiv.org/abs/2612.24413" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.24413" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Weidong Huang</name>
-    </author>
-    <author>
-      <name>Zhou Yang</name>
-    </author>
-    <author>
-      <name>Pu Wang</name>
-    </author>
-    <author>
-      <name>Sheng Nie</name>
-    </author>
-    <author>
-      <name>Xiaohuan Xi</name>
-    </author>
-    <author>
-      <name>Zijia Wang</name>
-    </author>
-    <author>
-      <name>Cheng Wang</name>
-    </author>
-    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">UAV-to-satellite cross-view geo-localization provides an alternative for autonomous UAV positioning in Global Navigation Satellite System (GNSS)-denied environments. However, disparities in imaging scale and field of view induce shifts in local spatial structures and frequency statistics, while UAV heading variations alter the spatial organization of visual features, degrading cross-view matching accuracy. Moreover, conventional task-specific models often require extensive annotated data and prolonged training. To address these challenges, this paper proposes the Spatial-Spectral and Polar-Frequency Enhanced DINOv3 Network (SSP-DINO-Net). A remote-sensing-pretrained DINOv3 backbone is employed, with parameter updates restricted to its final two Transformer blocks. A Zero-Init Spatial-Spectral Adapter (ZSSA) refines patch-level representations through local spatial interactions and frequency modulation, with zero-initialized residual scaling limiting perturbations to pretrained features during initial adaptation. A Polar-Frequency Aggregator (PFA) organizes local features in radial-angular coordinates and extracts angular Fourier magnitude responses to improve descriptor stability under heading variations. Experiments on UAV-VisLoc and SUES-200 demonstrate that SSP-DINO-Net outperforms most representative state-of-the-art methods across diverse cross-view imaging conditions. Further evaluations demonstrate high retrieval accuracy under limited training samples and reduced training budgets, highlighting its data efficiency and training effectiveness.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.24355</id>
-    <title>Flow-ReID: Cross-View Spherical Flow Matching for Aerial-Ground Person Re-Identification</title>
-    <link href="https://arxiv.org/abs/2612.24355" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.24355" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Pingping Zhang</name>
-    </author>
-    <author>
-      <name>Yakun Huo</name>
-    </author>
-    <author>
-      <name>Shuai Hao</name>
-    </author>
-    <author>
-      <name>Yizhuang Peng</name>
-    </author>
-    <author>
-      <name>Yang Liu</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Aerial-Ground Person Re-Identification (AGPReID) aims to retrieve the specific person captured by heterogeneous aerial and ground cameras views. Existing methods typically bridge the cross-view gap through a one-step alignment in Euclidean space. However, such a suboptimal alignment paradigm overlooks the progressive evolution of identity semantics under drastic viewpoint changes. To address these issues, we propose Flow-ReID, a novel cross-view spherical flow matching framework for AGPReID. Our proposed framework first uses slot attention to purify discriminative features by separating identity cues from view-related information and background distractions, and then progressively aligns identity representations through a continuous cross-view feature transport. Technically, we introduce Decoupled Feature Purification (DFP) to decompose entangled patch tokens into identity, background, and view semantics through a competitive slot assignment. In addition, we propose Cross-view Flow Matching (CFM) to learn a continuous spherical transformation path between aerial and ground representations. It learns a view-conditioned tangent velocity field that progressively moves the source feature toward its cross-view identity prototype along spherical paths. Extensive experiments on four public AGPReID benchmarks validate the effectiveness of our proposed methods.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.24352</id>
-    <title>Modality-View Collaborative Expert Learning for Multi-Modal Aerial Person Re-Identification: A New Benchmark</title>
-    <link href="https://arxiv.org/abs/2612.24352" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.24352" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Fuhu Wu</name>
-    </author>
-    <author>
-      <name>Zhixing He</name>
-    </author>
-    <author>
-      <name>Xixi Wan</name>
-    </author>
-    <author>
-      <name>Zi Wang</name>
-    </author>
-    <author>
-      <name>Aihua Zheng</name>
-    </author>
-    <author>
-      <name>Dong Geng</name>
-    </author>
-    <category term="re-identification" label="Person &amp; Object Re-Identification" />
-    <summary type="text">Multi-modal aerial person re-identification (ReID) aims to retrieve the same pedestrian across images captured by unmanned aerial vehicles (UAVs) using complementary multi-modal information. Unlike conventional ground multi-modal ReID or single-modal aerial ReID, this task simultaneously faces modality heterogeneity caused by different imaging mechanisms and severe viewpoint variations introduced by dynamic UAV motion. However, existing methods are not designed to handle both challenges jointly. To this end, we propose the Modality-View Collaborative Expert (MVCE) network, a unified framework for multi-modal interaction and aerial viewpoint enhancement. We first design a Modality Mutual Enhancement (MME) block that enhances local fine-grained details and global context across modalities. We then propose a View-Aware Mixture of Experts (VA-MoE) module to model aerial viewpoint variations. VA-MoE applies Feature Rotation Augmentation (FRA) to simulate spatial rotations in the feature space and routes the rotated features to shared and view-specific experts. We also construct MAP1233, a large-scale benchmark dedicated to multi-modal aerial person ReID. It contains 131,628 images in spatially aligned RGB and thermal infrared (TIR) pairs, captured by a UAV with coaxial dual lenses under daytime and nighttime conditions, at different flight altitudes, and from diverse viewpoints. On MAP1233, MVCE achieves 53.1% mAP and 67.0% Rank-1 accuracy, outperforming the best ground multi-modal and UAV single-modal methods by 4.1% and 4.7% mAP, respectively.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.23949</id>
-    <title>EGRGC: Evidence-Gated Reference Group Consistency for Long-Tailed Deep Metric Learning</title>
-    <link href="https://arxiv.org/abs/2612.23949" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.23949" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Zhenyang Niu</name>
-    </author>
-    <author>
-      <name>Xin Yuan</name>
-    </author>
-    <author>
-      <name>Yan Yang</name>
-    </author>
-    <author>
-      <name>Meiqi Wan</name>
-    </author>
-    <author>
-      <name>Wei Wang</name>
-    </author>
-    <category term="fine-grained-metric-learning" label="Fine-Grained Retrieval &amp; Metric Learning" />
-    <summary type="text">Deep metric learning (DML) learns transferable embeddings for unseen-class retrieval; proxy-based objectives optimize efficiently using one learned representative per training class. In class-disjoint long-tailed DML, class-balanced sampling equalizes batch exposure, but proxy estimates and inter-class references still rely on unequal numbers of distinct class observations. Prior approaches rebalance sample influence or regularize proxy structure, but generally do not explicitly separate reference construction from target-specific correction strength. We propose Evidence-Gated Reference Group Consistency (EGRGC), a plug-in regularizer that decouples these decisions. Probabilistic Reference Group (PRG) jointly resamples target and support-eligible provider observations in a fixed pretrained space to estimate target-specific reference composition and chance-adjusted reproducibility. Evidence-Gated Consistency (EGC) forms detached references from moving-average provider proxies, gating one-way correction by reproducibility and target need. Across seven controlled and natural long-tailed settings on CUB, Cars, and Pl@ntNet-300K, EGRGC achieves the best R@1 and MAP@R among the compared methods. Margins over the strongest baseline are $0.44\% \sim 2.63\%$ R@1 and $0.24\% \sim 2.40\%$ MAP@R. Matched factorial ablations show complementary gains from PRG and EGC, while transfer tests yield consistent R@1 improvements across three proxy objectives. These results support decoupling reference construction from use to regularize proxy geometry and improve unseen-class retrieval under unequal class evidence while retaining the base inference network without auxiliary branches at test time.</summary>
-  </entry>
-  <entry>
-    <id>https://arxiv.org/abs/2612.23898</id>
-    <title>Searching Places in Historical Photo Archives by Fusing Complementary Visual Features</title>
-    <link href="https://arxiv.org/abs/2612.23898" rel="alternate" type="text/html" />
-    <link href="https://arxiv.org/pdf/2612.23898" rel="related" type="application/pdf" title="PDF" />
-    <published>2026-12-15T00:00:00Z</published>
-    <updated>2026-12-16T00:00:00Z</updated>
-    <author>
-      <name>Ratan Sebastian</name>
-    </author>
-    <author>
-      <name>Eric Müller-Budack</name>
-    </author>
-    <author>
-      <name>Anett Hoppe</name>
-    </author>
-    <author>
-      <name>Ralph Ewerth</name>
-    </author>
-    <category term="image-retrieval" label="Image Retrieval &amp; Visual Search" />
-    <category term="instance-landmark-retrieval" label="Instance-Level &amp; Landmark Retrieval" />
-    <category term="place-recognition-geo-localization" label="Visual Place Recognition &amp; Geo-Localization" />
-    <summary type="text">Finding other photographs of the same building or place in a historical archives supports metadata enrichment and search. This is usually treated as instance-level image retrieval and solved with a single model which generates an image embedding trained to match the same place across viewpoints. However, it remains unclear how well such approaches perform on historical photo collections. We hypothesise that deep neural networks trained on related tasks have learned complementary features for this retrieval task. In this paper, we therefore investigate models for visual place recognition, geolocation and general image representation and propose two methods of fusing these models to combine their strengths: reciprocal rank fusion and distillation. We also suggest a fine-tuning approach that uses synthetically aged images for domain adaptation. The experimental results show that instance-retrieval models indeed perform significantly worse on four historical photo archives (mean average precision, mAP, below 0.70) compared to contemporary image retrieval benchmarks (mAP 0.85 to 0.92 on rOxford5k and rParis6k). The combination of complementary models using reciprocal rank fusion performs best and improves over the strongest single model on all four benchmarks by 1.6 to 2.7 mAP points, significantly on two of them. These results give first insights into the complementary strengths of different model types for instance-level place retrieval in historical photo archives.</summary>
   </entry>
 </feed>
